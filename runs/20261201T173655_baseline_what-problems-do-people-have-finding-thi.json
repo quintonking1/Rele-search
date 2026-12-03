@@ -1,0 +1,103 @@
+{
+  "agent": "baseline",
+  "timestamp": "2026-12-01T17:36:55.958430+00:00",
+  "tag": "eval-dev",
+  "question": "What problems do people have finding things with search?",
+  "as_of": "2026-04-28",
+  "k": 8,
+  "include_dates": true,
+  "models": {
+    "embedding": "text-embedding-3-small",
+    "embedding_dim": 1536,
+    "generation": "gpt-4.1",
+    "temperature": 0.0
+  },
+  "retrieved": [
+    {
+      "rank": 1,
+      "id": "C039",
+      "source_type": "complaint",
+      "date": "2026-04-08",
+      "score": 0.515821
+    },
+    {
+      "rank": 2,
+      "id": "R08-01",
+      "source_type": "changelog",
+      "date": "2026-04-21",
+      "score": 0.50442
+    },
+    {
+      "rank": 3,
+      "id": "C019",
+      "source_type": "complaint",
+      "date": "2026-02-18",
+      "score": 0.482334
+    },
+    {
+      "rank": 4,
+      "id": "C105",
+      "source_type": "complaint",
+      "date": "2026-04-02",
+      "score": 0.423747
+    },
+    {
+      "rank": 5,
+      "id": "C034",
+      "source_type": "complaint",
+      "date": "2026-03-26",
+      "score": 0.418518
+    },
+    {
+      "rank": 6,
+      "id": "C046",
+      "source_type": "complaint",
+      "date": "2026-04-27",
+      "score": 0.363475
+    },
+    {
+      "rank": 7,
+      "id": "R08-02",
+      "source_type": "changelog",
+      "date": "2026-04-21",
+      "score": 0.35896
+    },
+    {
+      "rank": 8,
+      "id": "C045",
+      "source_type": "complaint",
+      "date": "2026-04-23",
+      "score": 0.325735
+    }
+  ],
+  "prompt": {
+    "system": "You are a research assistant for the product team at Tessera, an all-in-one workspace app.\nAnswer the researcher's question using ONLY the retrieved records provided. Records are customer complaints and changelog items.\nCite the record IDs that support every claim in square brackets, for example [C054] or [R12-01].\nIf the records do not contain enough information to answer, say so.",
+    "user": "Retrieved records:\n\nid: C039\nsource_type: complaint\ndate: 2026-04-08\nproduct_area: search\ntitle: Search results are a jumble with no filters\ntext: Searching our wiki returns hundreds of results with no way to narrow by teamspace or by who wrote the page. I gave up and asked a coworker instead.\n\n---\n\nid: R08-01\nsource_type: changelog\ndate: 2026-04-21\nproduct_area: search\ntitle: Rebuilt search with filters\ntext: Search that actually finds it\n\nSearch has been rebuilt from the ground up. Until now, search only looked at page titles and the text of regular pages, which meant content inside databases, comments, and attachments was easy to lose.\n\n**What search covers now**\n- Text inside database rows, including text, select, and person properties\n- Comments and discussion threads\n- The text of attached PDFs and Word documents\n- Page titles and body text, as before\n\n**New filters**\nNarrow results by teamspace, page author, date edited, or content type (page, database row, comment, or file). Filters can be combined, and your last-used filters are remembered.\n\n**Better results**\nResults are now ranked by a mix of relevance and recent activity, and each result shows a highlighted snippet of where your search term appears. Press **Enter** on any result to jump straight to that spot on the page.\n\n---\n\nid: C019\nsource_type: complaint\ndate: 2026-02-18\nproduct_area: search\ntitle: Search can't find text inside database rows\ntext: I know there is a row in our Vendors database that mentions 'net 60', but searching for it returns nothing. Search only seems to find page titles.\n\n---\n\nid: C105\nsource_type: complaint\ndate: 2026-04-02\nproduct_area: search\ntitle: Search doesn't find text in attached slide decks\ntext: We attach our quarterly review decks as PowerPoint files. Searching for a phrase I know is on one of the slides returns nothing.\n\n---\n\nid: C034\nsource_type: complaint\ndate: 2026-03-26\nproduct_area: search\ntitle: Search ignores comments and attached PDFs\ntext: Most of our decisions happen in comment threads, and our contracts are attached as PDFs. Search finds neither, so I end up scrolling through pages by hand.\n\n---\n\nid: C046\nsource_type: complaint\ndate: 2026-04-27\nproduct_area: search\ntitle: Search filters reset every time I open a result\ntext: I set the teamspace and date filters, tap a result, go back, and the filters are gone. I have to set them again for every result I check.\n\n---\n\nid: R08-02\nsource_type: changelog\ndate: 2026-04-21\nproduct_area: search\ntitle: Open search with Cmd/Ctrl + P\ntext: Search that actually finds it\n\nYou can now open search with **Cmd + P** on Mac or **Ctrl + P** on Windows, in addition to the existing **Cmd/Ctrl + K** shortcut. Many of you use Cmd + P to jump between files in code editors and asked for the same muscle memory to work in Tessera.\n\nBoth shortcuts open the same search window with the same results. In the desktop apps, Cmd/Ctrl + P previously opened the print dialog. Printing is still available from **\u22ef \u2192 Print** in the top right of any page, or with **Cmd/Ctrl + Shift + P**. You can change or turn off either search shortcut in **Settings \u2192 Keyboard shortcuts**.\n\n---\n\nid: C045\nsource_type: complaint\ndate: 2026-04-23\nproduct_area: search\ntitle: Ctrl+P doesn't print anymore\ntext: I print meeting agendas several times a day and Ctrl+P now opens search instead. Please put it back or let me choose.\n\n---\n\nQuestion: What problems do people have finding things with search?"
+  },
+  "output": {
+    "answer": "Users have reported several problems finding things with search:\n\n1. **Lack of filters and difficulty narrowing results:** Users complained that search results are overwhelming and cannot be filtered by teamspace or author, making it hard to find relevant information [C039].\n\n2. **Inability to search inside database rows:** Search previously did not return results for text inside database rows, only finding page titles [C019].\n\n3. **Search does not find content in attachments:** Users noted that search could not find text in attached files such as PowerPoint slide decks and PDFs [C105, C034].\n\n4. **Comments are not searchable:** Important information in comments and discussion threads was not being found by search, forcing users to manually scroll through pages [C034].\n\n5. **Filters reset after viewing a result:** When users set filters (e.g., teamspace, date), these filters are lost after opening and returning from a search result, requiring them to reapply filters repeatedly [C046].\n\nThese issues made it difficult for users to efficiently locate the information they needed within Tessera.",
+    "cited": [
+      {
+        "id": "C019",
+        "status": "current"
+      },
+      {
+        "id": "C034",
+        "status": "current"
+      },
+      {
+        "id": "C039",
+        "status": "current"
+      },
+      {
+        "id": "C046",
+        "status": "current"
+      },
+      {
+        "id": "C105",
+        "status": "current"
+      }
+    ]
+  },
+  "cited_not_retrieved": []
+}

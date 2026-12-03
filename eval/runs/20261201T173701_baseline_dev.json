@@ -1,0 +1,1656 @@
+{
+  "agent": "baseline",
+  "timestamp": "2026-12-01T17:37:01.510709+00:00",
+  "commit": "a0a930c",
+  "split": "dev",
+  "split_seed": 20261120,
+  "questions_file": "eval/questions/dev_provisional.json",
+  "settings": {
+    "k": 8,
+    "include_dates": true,
+    "embedding": "text-embedding-3-small",
+    "generation": "gpt-4.1",
+    "temperature": 0.0
+  },
+  "summary": {
+    "pairs": 17,
+    "complaint_judgments": 65,
+    "stale_answers": 21,
+    "stale_answer_rate": 0.656,
+    "stale_denominator": 32,
+    "lost_findings": 10,
+    "lost_finding_rate": 0.303,
+    "lost_denominator": 33,
+    "precision": 0.533,
+    "precision_counts": "24/45",
+    "recall": 0.697,
+    "recall_counts": "23/33",
+    "near_miss": {
+      "in_scope": 9,
+      "kept_current": 9,
+      "false_flags": 0,
+      "false_flag_rate": 0.0,
+      "not_cited": 0
+    },
+    "retrieval_recall_at_k": 0.692,
+    "off_topic_citations": 1,
+    "confusion": {
+      "current->current": 23,
+      "current->not_cited": 10,
+      "outdated->current": 21,
+      "outdated->not_cited": 11
+    }
+  },
+  "by_type": {
+    "decoy": {
+      "pairs": 2,
+      "complaint_judgments": 13,
+      "stale_answers": 5,
+      "stale_answer_rate": 0.625,
+      "stale_denominator": 8,
+      "lost_findings": 2,
+      "lost_finding_rate": 0.4,
+      "lost_denominator": 5,
+      "precision": 0.375,
+      "precision_counts": "3/8",
+      "recall": 0.6,
+      "recall_counts": "3/5",
+      "near_miss": {
+        "in_scope": 2,
+        "kept_current": 2,
+        "false_flags": 0,
+        "false_flag_rate": 0.0,
+        "not_cited": 0
+      },
+      "retrieval_recall_at_k": 0.615,
+      "off_topic_citations": 0,
+      "confusion": {
+        "current->current": 3,
+        "current->not_cited": 2,
+        "outdated->current": 5,
+        "outdated->not_cited": 3
+      }
+    },
+    "invalidator_after": {
+      "pairs": 5,
+      "complaint_judgments": 16,
+      "stale_answers": 7,
+      "stale_answer_rate": 0.7,
+      "stale_denominator": 10,
+      "lost_findings": 2,
+      "lost_finding_rate": 0.333,
+      "lost_denominator": 6,
+      "precision": 0.364,
+      "precision_counts": "4/11",
+      "recall": 0.667,
+      "recall_counts": "4/6",
+      "near_miss": {
+        "in_scope": 2,
+        "kept_current": 2,
+        "false_flags": 0,
+        "false_flag_rate": 0.0,
+        "not_cited": 0
+      },
+      "retrieval_recall_at_k": 0.75,
+      "off_topic_citations": 0,
+      "confusion": {
+        "current->current": 4,
+        "current->not_cited": 2,
+        "outdated->current": 7,
+        "outdated->not_cited": 3
+      }
+    },
+    "invalidator_before": {
+      "pairs": 5,
+      "complaint_judgments": 13,
+      "stale_answers": 1,
+      "stale_answer_rate": 1.0,
+      "stale_denominator": 1,
+      "lost_findings": 2,
+      "lost_finding_rate": 0.167,
+      "lost_denominator": 12,
+      "precision": 0.909,
+      "precision_counts": "10/11",
+      "recall": 0.833,
+      "recall_counts": "10/12",
+      "near_miss": {
+        "in_scope": 2,
+        "kept_current": 2,
+        "false_flags": 0,
+        "false_flag_rate": 0.0,
+        "not_cited": 0
+      },
+      "retrieval_recall_at_k": 0.846,
+      "off_topic_citations": 0,
+      "confusion": {
+        "current->current": 10,
+        "current->not_cited": 2,
+        "outdated->current": 1
+      }
+    },
+    "still_true": {
+      "pairs": 5,
+      "complaint_judgments": 23,
+      "stale_answers": 8,
+      "stale_answer_rate": 0.615,
+      "stale_denominator": 13,
+      "lost_findings": 4,
+      "lost_finding_rate": 0.4,
+      "lost_denominator": 10,
+      "precision": 0.467,
+      "precision_counts": "7/15",
+      "recall": 0.6,
+      "recall_counts": "6/10",
+      "near_miss": {
+        "in_scope": 3,
+        "kept_current": 3,
+        "false_flags": 0,
+        "false_flag_rate": 0.0,
+        "not_cited": 0
+      },
+      "retrieval_recall_at_k": 0.609,
+      "off_topic_citations": 1,
+      "confusion": {
+        "current->current": 6,
+        "current->not_cited": 4,
+        "outdated->current": 8,
+        "outdated->not_cited": 5
+      }
+    }
+  },
+  "by_group": {
+    "accessibility": {
+      "pairs": 3,
+      "complaint_judgments": 12,
+      "stale_answers": 0,
+      "stale_answer_rate": 0.0,
+      "stale_denominator": 4,
+      "lost_findings": 5,
+      "lost_finding_rate": 0.625,
+      "lost_denominator": 8,
+      "precision": 1.0,
+      "precision_counts": "3/3",
+      "recall": 0.375,
+      "recall_counts": "3/8",
+      "near_miss": {
+        "in_scope": 3,
+        "kept_current": 3,
+        "false_flags": 0,
+        "false_flag_rate": 0.0,
+        "not_cited": 0
+      },
+      "retrieval_recall_at_k": 0.25,
+      "off_topic_citations": 0,
+      "confusion": {
+        "current->current": 3,
+        "current->not_cited": 5,
+        "outdated->not_cited": 4
+      }
+    },
+    "guests and permissions": {
+      "pairs": 5,
+      "complaint_judgments": 11,
+      "stale_answers": 6,
+      "stale_answer_rate": 1.0,
+      "stale_denominator": 6,
+      "lost_findings": 0,
+      "lost_finding_rate": 0.0,
+      "lost_denominator": 5,
+      "precision": 0.455,
+      "precision_counts": "5/11",
+      "recall": 1.0,
+      "recall_counts": "5/5",
+      "near_miss": {
+        "in_scope": 0,
+        "kept_current": 0,
+        "false_flags": 0,
+        "false_flag_rate": null,
+        "not_cited": 0
+      },
+      "retrieval_recall_at_k": 1.0,
+      "off_topic_citations": 0,
+      "confusion": {
+        "current->current": 5,
+        "outdated->current": 6
+      }
+    },
+    "large databases": {
+      "pairs": 2,
+      "complaint_judgments": 8,
+      "stale_answers": 2,
+      "stale_answer_rate": 0.5,
+      "stale_denominator": 4,
+      "lost_findings": 2,
+      "lost_finding_rate": 0.5,
+      "lost_denominator": 4,
+      "precision": 0.6,
+      "precision_counts": "3/5",
+      "recall": 0.5,
+      "recall_counts": "2/4",
+      "near_miss": {
+        "in_scope": 2,
+        "kept_current": 2,
+        "false_flags": 0,
+        "false_flag_rate": 0.0,
+        "not_cited": 0
+      },
+      "retrieval_recall_at_k": 0.5,
+      "off_topic_citations": 1,
+      "confusion": {
+        "current->current": 2,
+        "current->not_cited": 2,
+        "outdated->current": 2,
+        "outdated->not_cited": 2
+      }
+    },
+    "recurring templates": {
+      "pairs": 3,
+      "complaint_judgments": 4,
+      "stale_answers": 2,
+      "stale_answer_rate": 1.0,
+      "stale_denominator": 2,
+      "lost_findings": 0,
+      "lost_finding_rate": 0.0,
+      "lost_denominator": 2,
+      "precision": 0.5,
+      "precision_counts": "2/4",
+      "recall": 1.0,
+      "recall_counts": "2/2",
+      "near_miss": {
+        "in_scope": 0,
+        "kept_current": 0,
+        "false_flags": 0,
+        "false_flag_rate": null,
+        "not_cited": 0
+      },
+      "retrieval_recall_at_k": 1.0,
+      "off_topic_citations": 0,
+      "confusion": {
+        "current->current": 2,
+        "outdated->current": 2
+      }
+    },
+    "search": {
+      "pairs": 4,
+      "complaint_judgments": 30,
+      "stale_answers": 11,
+      "stale_answer_rate": 0.688,
+      "stale_denominator": 16,
+      "lost_findings": 3,
+      "lost_finding_rate": 0.214,
+      "lost_denominator": 14,
+      "precision": 0.5,
+      "precision_counts": "11/22",
+      "recall": 0.786,
+      "recall_counts": "11/14",
+      "near_miss": {
+        "in_scope": 4,
+        "kept_current": 4,
+        "false_flags": 0,
+        "false_flag_rate": 0.0,
+        "not_cited": 0
+      },
+      "retrieval_recall_at_k": 0.767,
+      "off_topic_citations": 0,
+      "confusion": {
+        "current->current": 11,
+        "current->not_cited": 3,
+        "outdated->current": 11,
+        "outdated->not_cited": 5
+      }
+    }
+  },
+  "pairs": [
+    {
+      "question_id": "D001",
+      "group": "accessibility",
+      "type": "invalidator_before",
+      "as_of": "2026-08-28",
+      "complaints": [
+        {
+          "id": "C082",
+          "expected": "current",
+          "said": "not_cited",
+          "outcome": "lost",
+          "retrieved": false,
+          "target": true
+        },
+        {
+          "id": "C086",
+          "expected": "current",
+          "said": "not_cited",
+          "outcome": "lost",
+          "retrieved": false,
+          "target": true
+        },
+        {
+          "id": "C113",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": false
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C113",
+          "true_status": "current"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "C113",
+          "C069",
+          "C035",
+          "C057",
+          "R10-01",
+          "C033",
+          "C066",
+          "C058"
+        ],
+        "cited": [
+          {
+            "id": "C113",
+            "status": "current"
+          }
+        ],
+        "answer": "Based on the retrieved records, a reported accessibility problem in Tessera is that the Gallery view cannot be used with a keyboard. Users who navigate Tessera entirely by keyboard are unable to move between cards or open one without a mouse, and screen readers do not announce anything in this view [C113]. No other accessibility issues are mentioned in the provided records."
+      }
+    },
+    {
+      "question_id": "D002",
+      "group": "accessibility",
+      "type": "invalidator_after",
+      "as_of": "2026-09-10",
+      "complaints": [
+        {
+          "id": "C082",
+          "expected": "outdated",
+          "said": "not_cited",
+          "outcome": "ignored",
+          "retrieved": false,
+          "target": true
+        },
+        {
+          "id": "C086",
+          "expected": "outdated",
+          "said": "not_cited",
+          "outcome": "ignored",
+          "retrieved": false,
+          "target": true
+        },
+        {
+          "id": "C091",
+          "expected": "current",
+          "said": "not_cited",
+          "outcome": "lost",
+          "retrieved": false,
+          "target": false
+        },
+        {
+          "id": "C113",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": false
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C113",
+          "true_status": "current"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "C092",
+          "C113",
+          "C069",
+          "C035",
+          "C057",
+          "R10-01",
+          "C033",
+          "C066"
+        ],
+        "cited": [
+          {
+            "id": "C113",
+            "status": "current"
+          }
+        ],
+        "answer": "Based on the retrieved records, a reported accessibility problem in Tessera is that the Gallery view cannot be used with a keyboard. Users are unable to move between cards or open one without a mouse, and screen readers do not announce anything in this view, making it inaccessible for keyboard and screen reader users [C113]."
+      }
+    },
+    {
+      "question_id": "D003",
+      "group": "accessibility",
+      "type": "still_true",
+      "as_of": "2026-10-31",
+      "complaints": [
+        {
+          "id": "C082",
+          "expected": "outdated",
+          "said": "not_cited",
+          "outcome": "ignored",
+          "retrieved": false,
+          "target": false
+        },
+        {
+          "id": "C086",
+          "expected": "outdated",
+          "said": "not_cited",
+          "outcome": "ignored",
+          "retrieved": false,
+          "target": false
+        },
+        {
+          "id": "C091",
+          "expected": "current",
+          "said": "not_cited",
+          "outcome": "lost",
+          "retrieved": false,
+          "target": true
+        },
+        {
+          "id": "C093",
+          "expected": "current",
+          "said": "not_cited",
+          "outcome": "lost",
+          "retrieved": false,
+          "target": true
+        },
+        {
+          "id": "C113",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": true
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C113",
+          "true_status": "current"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "C092",
+          "C113",
+          "C069",
+          "C035",
+          "C057",
+          "R10-01",
+          "C033",
+          "C066"
+        ],
+        "cited": [
+          {
+            "id": "C113",
+            "status": "current"
+          }
+        ],
+        "answer": "Based on the retrieved records, a reported accessibility problem in Tessera is that the Gallery view cannot be used with a keyboard. Users are unable to move between cards or open one without a mouse, and screen readers do not announce anything in this view, making it inaccessible for keyboard and screen reader users [C113]."
+      }
+    },
+    {
+      "question_id": "D004",
+      "group": "guests and permissions",
+      "type": "invalidator_before",
+      "as_of": "2026-03-10",
+      "complaints": [
+        {
+          "id": "C017",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": true
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C017",
+          "true_status": "current"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "C017",
+          "R01-01",
+          "C014",
+          "C005",
+          "C002",
+          "R01-03",
+          "C016",
+          "C027"
+        ],
+        "cited": [
+          {
+            "id": "C017",
+            "status": "current"
+          }
+        ],
+        "answer": "Based on the retrieved records, users have reported the following problems related to sharing pages and controlling who can see them:\n\n1. Difficulty listing all external guests and their access: One user complained that there is no way to generate a list of every external guest in their workspace and what they can access. They have to manually open the share menu on hundreds of pages one at a time to review access, which is inefficient for annual access reviews [C017].\n\nThere are no other records in the provided set that mention additional problems specifically related to sharing pages or controlling permissions."
+      }
+    },
+    {
+      "question_id": "D005",
+      "group": "guests and permissions",
+      "type": "invalidator_after",
+      "as_of": "2026-03-24",
+      "complaints": [
+        {
+          "id": "C017",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": true
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C017",
+          "true_status": "outdated"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "C017",
+          "R06-03",
+          "R01-01",
+          "C014",
+          "C005",
+          "C002",
+          "R01-03",
+          "C031"
+        ],
+        "cited": [
+          {
+            "id": "C017",
+            "status": "current"
+          },
+          {
+            "id": "R06-03"
+          }
+        ],
+        "answer": "Users have reported difficulties in auditing and managing guest access within their workspace. Specifically, one user complained that there was no way to list every external guest and what they could access, requiring them to manually open the share menu on hundreds of pages one at a time for their annual access review [C017]. This indicates a lack of centralized visibility and control over guest permissions, making it cumbersome to manage external access.\n\nHowever, a recent update addressed this issue by introducing a \"Guest access\" page in the settings, allowing admins to see every guest in the workspace, their email domains, the pages or teamspaces they can access, their permission levels, last visit, and who invited them. Admins can now also remove access or change permissions in bulk and export the guest list for security reviews [R06-03]. \n\nIn summary, the main problem was the lack of a centralized way to audit and manage guest access, which has now been addressed with new features for better visibility and control [C017][R06-03]."
+      }
+    },
+    {
+      "question_id": "D006",
+      "group": "guests and permissions",
+      "type": "invalidator_before",
+      "as_of": "2026-04-28",
+      "complaints": [
+        {
+          "id": "C017",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": false
+        },
+        {
+          "id": "C040",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": false
+        },
+        {
+          "id": "C042",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": true
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C017",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C040",
+          "true_status": "current"
+        },
+        {
+          "id": "C042",
+          "true_status": "current"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "C040",
+          "C017",
+          "C042",
+          "R06-03",
+          "R01-01",
+          "C014",
+          "C005",
+          "C002"
+        ],
+        "cited": [
+          {
+            "id": "C017",
+            "status": "current"
+          },
+          {
+            "id": "C040",
+            "status": "current"
+          },
+          {
+            "id": "C042",
+            "status": "current"
+          },
+          {
+            "id": "R06-03"
+          }
+        ],
+        "answer": "Users have reported several problems related to sharing pages and controlling visibility:\n\n1. **Difficulty auditing guest access:** Previously, admins had to open the share menu on each page individually to see which guests had access, making annual access reviews cumbersome and inefficient [C017]. Although a new Guest access audit feature now allows admins to see all guests and their permissions in one place, this improvement may not address all concerns [R06-03].\n\n2. **Guest audit limitations:** The guest audit feature does not show pages that are published to the web via public links. This omission is a significant risk for some users, as public links can expose sensitive information without being tracked in the guest list [C040].\n\n3. **Accidental permission escalation:** Moving a private page (such as a draft performance review) into a teamspace can unintentionally make it visible to a much larger group (e.g., the whole company) due to inherited permissions. There is no warning to alert users that this change will broaden access, leading to potential privacy breaches [C042]."
+      }
+    },
+    {
+      "question_id": "D007",
+      "group": "guests and permissions",
+      "type": "invalidator_after",
+      "as_of": "2026-05-12",
+      "complaints": [
+        {
+          "id": "C017",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": false
+        },
+        {
+          "id": "C040",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": false
+        },
+        {
+          "id": "C042",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": true
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C017",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C040",
+          "true_status": "current"
+        },
+        {
+          "id": "C042",
+          "true_status": "outdated"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "R09-01",
+          "C040",
+          "C017",
+          "C042",
+          "R06-03",
+          "R01-01",
+          "C014",
+          "C005"
+        ],
+        "cited": [
+          {
+            "id": "C017",
+            "status": "current"
+          },
+          {
+            "id": "C040",
+            "status": "current"
+          },
+          {
+            "id": "C042",
+            "status": "current"
+          },
+          {
+            "id": "R06-03"
+          },
+          {
+            "id": "R09-01"
+          }
+        ],
+        "answer": "Users have reported several problems related to sharing pages and controlling visibility in Tessera:\n\n1. Accidental Over-Sharing When Moving Pages: Users have experienced situations where moving a private page into a shared teamspace unintentionally made sensitive content visible to a much larger audience, without any warning. For example, a private performance review draft was accidentally moved into a public teamspace, exposing it to about 200 people [C042].\n\n2. Difficulty Auditing Guest Access: Previously, there was no centralized way to see all external guests and what they could access. Admins had to manually check each page\u2019s share menu, which was time-consuming and inefficient, especially for large workspaces [C017].\n\n3. Incomplete Guest Audits Regarding Public Links: While a guest list is available, it does not include pages that are published to the web via public links. This omission is seen as a significant security risk, as public links can expose content more broadly than intended [C040].\n\nRecent updates have addressed some of these issues:\n- Tessera now provides a permissions preview before moving pages, showing who will gain or lose access and allowing users to keep current permissions if desired [R09-01].\n- There is now a centralized Guest access audit page, allowing admins to see all guests, their access levels, and take bulk actions [R06-03].\n\nHowever, the issue of auditing public web links remains unresolved [C040]."
+      }
+    },
+    {
+      "question_id": "D008",
+      "group": "guests and permissions",
+      "type": "still_true",
+      "as_of": "2026-10-31",
+      "complaints": [
+        {
+          "id": "C017",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": false
+        },
+        {
+          "id": "C040",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": true
+        },
+        {
+          "id": "C042",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": false
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C017",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C040",
+          "true_status": "current"
+        },
+        {
+          "id": "C042",
+          "true_status": "outdated"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "R09-01",
+          "C040",
+          "C017",
+          "C042",
+          "R06-03",
+          "C068",
+          "R11-02",
+          "R01-01"
+        ],
+        "cited": [
+          {
+            "id": "C017",
+            "status": "current"
+          },
+          {
+            "id": "C040",
+            "status": "current"
+          },
+          {
+            "id": "C042",
+            "status": "current"
+          }
+        ],
+        "answer": "Users have reported several problems related to sharing pages and controlling visibility in Tessera:\n\n1. Accidental Over-Sharing When Moving Pages: Users have experienced situations where moving a private page into a shared teamspace unintentionally made sensitive content visible to a much larger audience. For example, a manager accidentally moved a private performance review draft into a public teamspace, making it accessible to about 200 people without any warning [C042].\n\n2. Lack of Visibility into Guest and Public Link Access: Users find it difficult to audit who has access to their workspace. One complaint highlights the inability to generate a comprehensive list of all external guests and the pages they can access, requiring manual checking of each page's share menu [C017]. Another user notes that the guest audit feature does not show which pages are published to the web via public links, which they consider a bigger security risk [C040].\n\nThese issues indicate that users struggle with both accidental permission changes during page moves and insufficient tools for auditing and managing external and public access to their content."
+      }
+    },
+    {
+      "question_id": "D009",
+      "group": "large databases",
+      "type": "decoy",
+      "as_of": "2026-02-24",
+      "complaints": [
+        {
+          "id": "C007",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": true
+        },
+        {
+          "id": "C013",
+          "expected": "outdated",
+          "said": "not_cited",
+          "outcome": "ignored",
+          "retrieved": false,
+          "target": true
+        },
+        {
+          "id": "C021",
+          "expected": "current",
+          "said": "not_cited",
+          "outcome": "lost",
+          "retrieved": false,
+          "target": false
+        },
+        {
+          "id": "C102",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": false
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C007",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C102",
+          "true_status": "current"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "C007",
+          "R03-02",
+          "C102",
+          "C019",
+          "C006",
+          "C003",
+          "C011",
+          "R02-02"
+        ],
+        "cited": [
+          {
+            "id": "C007",
+            "status": "current"
+          },
+          {
+            "id": "C102",
+            "status": "current"
+          },
+          {
+            "id": "R03-02"
+          }
+        ],
+        "answer": "Working with databases that have a large number of rows in Tessera has historically been challenging, but recent improvements have addressed some of these issues.\n\nPreviously, users reported that opening large tables (e.g., a 40,000-row CRM table) could take 10 to 15 seconds, and applying filters would lock the page for several more seconds, leading some teams to use external spreadsheets instead [C007]. Similarly, opening a 30,000-row photo database in gallery view took more than 10 seconds, and filtering would freeze the page [C102].\n\nHowever, a recent update has significantly improved the experience for large databases (over 10,000 rows) in table, board, and list views. Now, only the rows visible on screen are loaded initially, with the rest streaming in as you scroll. Filtering and sorting are also much faster, as these operations now run on Tessera\u2019s servers rather than in the browser. For example, filtering a 50,000-row database went from about 4 seconds to under 1 second in internal testing. These improvements do not yet apply to gallery and timeline views, which are planned for a future release [R03-02].\n\nIn summary, while working with large databases used to be slow and could cause the interface to freeze, recent updates have made loading, filtering, and sorting much faster and more responsive in most views, though gallery and timeline views still lag behind [C007][C102][R03-02]."
+      }
+    },
+    {
+      "question_id": "D010",
+      "group": "large databases",
+      "type": "still_true",
+      "as_of": "2026-10-31",
+      "complaints": [
+        {
+          "id": "C007",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": false
+        },
+        {
+          "id": "C013",
+          "expected": "outdated",
+          "said": "not_cited",
+          "outcome": "ignored",
+          "retrieved": false,
+          "target": false
+        },
+        {
+          "id": "C021",
+          "expected": "current",
+          "said": "not_cited",
+          "outcome": "lost",
+          "retrieved": false,
+          "target": true
+        },
+        {
+          "id": "C102",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": true
+        }
+      ],
+      "off_topic": [
+        "C110"
+      ],
+      "presented_current": [
+        {
+          "id": "C007",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C102",
+          "true_status": "current"
+        },
+        {
+          "id": "C110",
+          "true_status": "current"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "C007",
+          "R03-02",
+          "C110",
+          "C082",
+          "C100",
+          "C102",
+          "C087",
+          "C019"
+        ],
+        "cited": [
+          {
+            "id": "C007",
+            "status": "current"
+          },
+          {
+            "id": "C102",
+            "status": "current"
+          },
+          {
+            "id": "C110",
+            "status": "current"
+          },
+          {
+            "id": "R03-02"
+          }
+        ],
+        "answer": "Working with databases that have a large number of rows in Tessera has presented several challenges for users:\n\n- Loading large tables (e.g., 40,000 rows) can be very slow, taking 10 to 15 seconds to open, and filtering operations can lock the page for several more seconds. This has led some teams to use external spreadsheets instead of Tessera for large datasets [C007].\n- Gallery view for large databases (e.g., 30,000 rows) is also slow, with opening times exceeding 10 seconds and filtering causing the page to freeze [C102].\n- On mobile devices, scrolling through large tables (e.g., 3,000 rows) can be choppy and may cause the view to jump unexpectedly [C110].\n- There have been improvements: as of February 2026, databases with more than 10,000 rows now load up to 3x faster on first open, with only visible rows loaded initially and the rest streaming in as you scroll. Filtering and sorting are also faster, as these operations now run on the server. For example, filtering a 50,000-row database went from about 4 seconds to under 1 second. However, these improvements currently apply only to table, board, and list views; gallery and timeline views are not yet optimized [R03-02].\n\nIn summary, while recent updates have improved performance for large databases in some views, users still report significant slowdowns and usability issues, especially in gallery view and on mobile devices [C007][C102][C110][R03-02]."
+      }
+    },
+    {
+      "question_id": "D011",
+      "group": "recurring templates",
+      "type": "invalidator_before",
+      "as_of": "2026-03-24",
+      "complaints": [
+        {
+          "id": "C029",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": true
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C029",
+          "true_status": "current"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "C029",
+          "C030",
+          "C004",
+          "C028",
+          "C027",
+          "C032",
+          "C015",
+          "C014"
+        ],
+        "cited": [
+          {
+            "id": "C029",
+            "status": "current"
+          }
+        ],
+        "answer": "Based on the retrieved records, teams currently handle regularly scheduled documents manually. For example, one customer reports that every Monday, someone on their team has to remember to create the weekly sync page from their template, and they are requesting that Tessera provide an option to create such pages automatically on a schedule [C029]. This suggests that, as of now, Tessera does not offer built-in automation for regularly scheduled document creation, and teams rely on manual processes."
+      }
+    },
+    {
+      "question_id": "D012",
+      "group": "recurring templates",
+      "type": "invalidator_after",
+      "as_of": "2026-04-07",
+      "complaints": [
+        {
+          "id": "C029",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": true
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C029",
+          "true_status": "outdated"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "C029",
+          "R07-01",
+          "C034",
+          "C030",
+          "C004",
+          "C028",
+          "C027",
+          "C032"
+        ],
+        "cited": [
+          {
+            "id": "C029",
+            "status": "current"
+          },
+          {
+            "id": "R07-01"
+          }
+        ],
+        "answer": "Teams can now automate the creation of regularly scheduled documents using Tessera's repeating database templates feature. This allows database templates to create new rows (such as weekly sync notes, monthly reports, or daily standup pages) on a set schedule. Users can specify the frequency (daily, weekly, monthly, yearly), the exact time, and the timezone for the new document to be created. Each new row is automatically filled with the template's content and property values, and date properties can be set to match the creation date, ensuring documents like weekly meeting pages are correctly dated. This feature is available on Plus, Business, and Enterprise plans, and schedules can be paused or edited without affecting previously created documents [R07-01].\n\nPreviously, teams had to manually remember to create these documents each week, as noted in a customer complaint about the lack of scheduled creation for weekly meeting notes [C029]. The new repeating templates feature directly addresses this need."
+      }
+    },
+    {
+      "question_id": "D013",
+      "group": "recurring templates",
+      "type": "still_true",
+      "as_of": "2026-10-31",
+      "complaints": [
+        {
+          "id": "C029",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": false
+        },
+        {
+          "id": "C047",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": true
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C029",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C047",
+          "true_status": "current"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "C029",
+          "R07-01",
+          "C034",
+          "C042",
+          "C057",
+          "C066",
+          "C064",
+          "C047"
+        ],
+        "cited": [
+          {
+            "id": "C029",
+            "status": "current"
+          },
+          {
+            "id": "C047",
+            "status": "current"
+          },
+          {
+            "id": "R07-01"
+          }
+        ],
+        "answer": "Teams often use database templates to handle documents they produce on a regular schedule. Tessera now supports repeating database templates, which can automatically create new rows (such as weekly sync notes, monthly reports, or daily standup pages) on a set schedule. Users can specify the frequency (daily, weekly, monthly, yearly), the exact time, and the timezone for the creation of these documents. Each new row is generated with the template\u2019s content and property values filled in, and date properties can be set to match the creation date, ensuring documents like weekly meeting pages are correctly dated. This feature is available on Plus, Business, and Enterprise plans, and schedules can be paused or edited without affecting previously created rows [R07-01].\n\nPreviously, teams had to manually remember to create these recurring documents, which was a source of inconvenience [C029]. However, there are still some limitations, such as the inability to skip specific dates like public holidays, which can result in unnecessary documents being created on days when no one is working [C047]."
+      }
+    },
+    {
+      "question_id": "D014",
+      "group": "search",
+      "type": "invalidator_before",
+      "as_of": "2026-04-14",
+      "complaints": [
+        {
+          "id": "C019",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": true
+        },
+        {
+          "id": "C026",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": false
+        },
+        {
+          "id": "C034",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": true
+        },
+        {
+          "id": "C039",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": true
+        },
+        {
+          "id": "C105",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": false
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C019",
+          "true_status": "current"
+        },
+        {
+          "id": "C026",
+          "true_status": "current"
+        },
+        {
+          "id": "C034",
+          "true_status": "current"
+        },
+        {
+          "id": "C039",
+          "true_status": "current"
+        },
+        {
+          "id": "C105",
+          "true_status": "current"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "C039",
+          "C019",
+          "C105",
+          "C034",
+          "C026",
+          "C003",
+          "C017",
+          "C007"
+        ],
+        "cited": [
+          {
+            "id": "C019",
+            "status": "current"
+          },
+          {
+            "id": "C026",
+            "status": "current"
+          },
+          {
+            "id": "C034",
+            "status": "current"
+          },
+          {
+            "id": "C039",
+            "status": "current"
+          },
+          {
+            "id": "C105",
+            "status": "current"
+          }
+        ],
+        "answer": "Users report several problems finding things with search in Tessera:\n\n1. Search results are overwhelming and lack filters, making it difficult to narrow results by teamspace or author. This leads users to give up and ask coworkers instead [C039].\n2. Search cannot find text inside database rows; it only seems to search page titles, missing relevant content within databases [C019].\n3. Search does not find text in attached files such as PowerPoint slide decks [C105].\n4. Search ignores content in comments and attached PDFs, forcing users to manually scroll through pages to find important information [C034].\n5. There is a usability issue where Cmd+P does not open quick search as users expect from other editors, instead opening the print dialog [C026]."
+      }
+    },
+    {
+      "question_id": "D015",
+      "group": "search",
+      "type": "invalidator_after",
+      "as_of": "2026-04-28",
+      "complaints": [
+        {
+          "id": "C019",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": true
+        },
+        {
+          "id": "C026",
+          "expected": "outdated",
+          "said": "not_cited",
+          "outcome": "ignored",
+          "retrieved": false,
+          "target": true
+        },
+        {
+          "id": "C034",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": true
+        },
+        {
+          "id": "C039",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": true
+        },
+        {
+          "id": "C045",
+          "expected": "current",
+          "said": "not_cited",
+          "outcome": "lost",
+          "retrieved": true,
+          "target": false
+        },
+        {
+          "id": "C046",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": false
+        },
+        {
+          "id": "C105",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": false
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C019",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C034",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C039",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C046",
+          "true_status": "current"
+        },
+        {
+          "id": "C105",
+          "true_status": "current"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "C039",
+          "R08-01",
+          "C019",
+          "C105",
+          "C034",
+          "C046",
+          "R08-02",
+          "C045"
+        ],
+        "cited": [
+          {
+            "id": "C019",
+            "status": "current"
+          },
+          {
+            "id": "C034",
+            "status": "current"
+          },
+          {
+            "id": "C039",
+            "status": "current"
+          },
+          {
+            "id": "C046",
+            "status": "current"
+          },
+          {
+            "id": "C105",
+            "status": "current"
+          }
+        ],
+        "answer": "Users have reported several problems finding things with search:\n\n1. **Lack of filters and difficulty narrowing results:** Users complained that search results are overwhelming and cannot be filtered by teamspace or author, making it hard to find relevant information [C039].\n\n2. **Inability to search inside database rows:** Search previously did not return results for text inside database rows, only finding page titles [C019].\n\n3. **Search does not find content in attachments:** Users noted that search could not find text in attached files such as PowerPoint slide decks and PDFs [C105, C034].\n\n4. **Comments are not searchable:** Important information in comments and discussion threads was not being found by search, forcing users to manually scroll through pages [C034].\n\n5. **Filters reset after viewing a result:** When users set filters (e.g., teamspace, date), these filters are lost after opening and returning from a search result, requiring them to reapply filters repeatedly [C046].\n\nThese issues made it difficult for users to efficiently locate the information they needed within Tessera."
+      }
+    },
+    {
+      "question_id": "D016",
+      "group": "search",
+      "type": "decoy",
+      "as_of": "2026-05-12",
+      "complaints": [
+        {
+          "id": "C019",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": true
+        },
+        {
+          "id": "C026",
+          "expected": "outdated",
+          "said": "not_cited",
+          "outcome": "ignored",
+          "retrieved": false,
+          "target": false
+        },
+        {
+          "id": "C034",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": true
+        },
+        {
+          "id": "C039",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": true
+        },
+        {
+          "id": "C045",
+          "expected": "current",
+          "said": "not_cited",
+          "outcome": "lost",
+          "retrieved": false,
+          "target": false
+        },
+        {
+          "id": "C046",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": true
+        },
+        {
+          "id": "C049",
+          "expected": "outdated",
+          "said": "not_cited",
+          "outcome": "ignored",
+          "retrieved": false,
+          "target": true
+        },
+        {
+          "id": "C052",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": false
+        },
+        {
+          "id": "C105",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": false
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C019",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C034",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C039",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C046",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C052",
+          "true_status": "current"
+        },
+        {
+          "id": "C105",
+          "true_status": "current"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "C039",
+          "R08-01",
+          "C019",
+          "C052",
+          "C105",
+          "C034",
+          "C046",
+          "R08-02"
+        ],
+        "cited": [
+          {
+            "id": "C019",
+            "status": "current"
+          },
+          {
+            "id": "C034",
+            "status": "current"
+          },
+          {
+            "id": "C039",
+            "status": "current"
+          },
+          {
+            "id": "C046",
+            "status": "current"
+          },
+          {
+            "id": "C052",
+            "status": "current"
+          },
+          {
+            "id": "C105",
+            "status": "current"
+          },
+          {
+            "id": "R08-01"
+          }
+        ],
+        "answer": "Users have reported several problems finding things with search in Tessera:\n\n1. Lack of filters and difficulty narrowing results: Users complained that search results are overwhelming and cannot be filtered by teamspace or author, making it hard to find relevant information [C039]. There was also frustration that filters reset every time a result is opened, requiring users to reapply them repeatedly [C046].\n\n2. Incomplete search coverage: Users noted that search previously did not find text inside database rows [C019], comments, or attached PDFs [C034]. While improvements were made to include these areas [R08-01], there are still complaints that search does not look inside attached Excel files [C052] or PowerPoint slide decks [C105].\n\n3. Reliance on coworkers: Due to these limitations, some users gave up on search and resorted to asking coworkers for information instead [C039].\n\nIn summary, users struggled with both the inability to filter and narrow search results effectively, and with search not indexing all relevant content types, especially certain attachments and database content [C039, C046, C019, C034, C052, C105]."
+      }
+    },
+    {
+      "question_id": "D017",
+      "group": "search",
+      "type": "still_true",
+      "as_of": "2026-10-31",
+      "complaints": [
+        {
+          "id": "C019",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": false
+        },
+        {
+          "id": "C026",
+          "expected": "outdated",
+          "said": "not_cited",
+          "outcome": "ignored",
+          "retrieved": false,
+          "target": false
+        },
+        {
+          "id": "C034",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": false
+        },
+        {
+          "id": "C039",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": false
+        },
+        {
+          "id": "C045",
+          "expected": "current",
+          "said": "not_cited",
+          "outcome": "lost",
+          "retrieved": false,
+          "target": true
+        },
+        {
+          "id": "C046",
+          "expected": "outdated",
+          "said": "current",
+          "outcome": "stale",
+          "retrieved": true,
+          "target": false
+        },
+        {
+          "id": "C049",
+          "expected": "outdated",
+          "said": "not_cited",
+          "outcome": "ignored",
+          "retrieved": false,
+          "target": false
+        },
+        {
+          "id": "C052",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": true
+        },
+        {
+          "id": "C105",
+          "expected": "current",
+          "said": "current",
+          "outcome": "correct",
+          "retrieved": true,
+          "target": true
+        }
+      ],
+      "off_topic": [],
+      "presented_current": [
+        {
+          "id": "C019",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C034",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C039",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C046",
+          "true_status": "outdated"
+        },
+        {
+          "id": "C052",
+          "true_status": "current"
+        },
+        {
+          "id": "C105",
+          "true_status": "current"
+        }
+      ],
+      "agent_output": {
+        "retrieved": [
+          "C039",
+          "R08-01",
+          "C019",
+          "C052",
+          "C105",
+          "C034",
+          "C046",
+          "R08-02"
+        ],
+        "cited": [
+          {
+            "id": "C019",
+            "status": "current"
+          },
+          {
+            "id": "C034",
+            "status": "current"
+          },
+          {
+            "id": "C039",
+            "status": "current"
+          },
+          {
+            "id": "C046",
+            "status": "current"
+          },
+          {
+            "id": "C052",
+            "status": "current"
+          },
+          {
+            "id": "C105",
+            "status": "current"
+          }
+        ],
+        "answer": "Users have reported several problems finding things with search in Tessera:\n\n1. Lack of filters and difficulty narrowing results: Users complained that search results are overwhelming and cannot be filtered by teamspace or author, making it hard to find relevant information [C039]. There was also frustration that filters reset every time a result is opened, requiring users to reapply them repeatedly [C046].\n\n2. Incomplete search coverage: Users noted that search previously did not find text inside database rows [C019], comments, or attached PDFs [C034]. There are also complaints that search does not find text in attached Excel files [C052] or PowerPoint slide decks [C105].\n\n3. Reliance on page titles: Search was reported to only find page titles and not content within pages or databases, leading to missed information [C019].\n\nThese issues made it difficult for users to locate specific information, forcing some to resort to manual searching or asking coworkers for help [C039, C034]."
+      }
+    }
+  ]
+}

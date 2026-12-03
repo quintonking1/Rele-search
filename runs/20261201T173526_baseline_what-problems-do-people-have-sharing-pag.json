@@ -1,0 +1,87 @@
+{
+  "agent": "baseline",
+  "timestamp": "2026-12-01T17:35:26.027341+00:00",
+  "tag": "eval-dev",
+  "question": "What problems do people have sharing pages and controlling who can see them?",
+  "as_of": "2026-03-10",
+  "k": 8,
+  "include_dates": true,
+  "models": {
+    "embedding": "text-embedding-3-small",
+    "embedding_dim": 1536,
+    "generation": "gpt-4.1",
+    "temperature": 0.0
+  },
+  "retrieved": [
+    {
+      "rank": 1,
+      "id": "C017",
+      "source_type": "complaint",
+      "date": "2026-02-09",
+      "score": 0.354712
+    },
+    {
+      "rank": 2,
+      "id": "R01-01",
+      "source_type": "changelog",
+      "date": "2026-01-13",
+      "score": 0.323359
+    },
+    {
+      "rank": 3,
+      "id": "C014",
+      "source_type": "complaint",
+      "date": "2026-02-03",
+      "score": 0.321606
+    },
+    {
+      "rank": 4,
+      "id": "C005",
+      "source_type": "complaint",
+      "date": "2026-01-06",
+      "score": 0.320943
+    },
+    {
+      "rank": 5,
+      "id": "C002",
+      "source_type": "complaint",
+      "date": "2025-12-09",
+      "score": 0.315823
+    },
+    {
+      "rank": 6,
+      "id": "R01-03",
+      "source_type": "changelog",
+      "date": "2026-01-13",
+      "score": 0.299654
+    },
+    {
+      "rank": 7,
+      "id": "C016",
+      "source_type": "complaint",
+      "date": "2026-02-06",
+      "score": 0.28875
+    },
+    {
+      "rank": 8,
+      "id": "C027",
+      "source_type": "complaint",
+      "date": "2026-03-09",
+      "score": 0.262089
+    }
+  ],
+  "prompt": {
+    "system": "You are a research assistant for the product team at Tessera, an all-in-one workspace app.\nAnswer the researcher's question using ONLY the retrieved records provided. Records are customer complaints and changelog items.\nCite the record IDs that support every claim in square brackets, for example [C054] or [R12-01].\nIf the records do not contain enough information to answer, say so.",
+    "user": "Retrieved records:\n\nid: C017\nsource_type: complaint\ndate: 2026-02-09\nproduct_area: sharing and permissions\ntitle: No way to list every guest in our workspace\ntext: For our annual access review I need a list of every external guest and what they can reach. Right now I have to open the share menu on hundreds of pages one at a time.\n\n---\n\nid: R01-01\nsource_type: changelog\ndate: 2026-01-13\nproduct_area: editor/pages\ntitle: Redesigned sidebar\ntext: A cleaner home for your workspace\n\nThe sidebar has been rebuilt from the ground up. As workspaces grew, a single flat list of pages became hard to scan, so we reorganized it around how teams actually work.\n\n**What's new**\n- Pages are now grouped by **teamspace**, with each teamspace collapsible on its own\n- A dedicated **Favorites** section sits at the top, so the pages you open most are always one click away\n- **Private** pages live in their own area below your teamspaces\n- Drag a page from one teamspace to another directly in the sidebar to move it\n\n**What's changed**\nThe old flat page list has been retired. Existing pages were sorted into teamspaces automatically based on where they were shared. Pages that were not shared with any teamspace now appear under Private.\n\n**Good to know**\nWorkspace owners can reorder teamspaces for everyone in **Settings \u2192 Teamspaces**. Individual members can still collapse or hide teamspaces they don't use.\n\n---\n\nid: C014\nsource_type: complaint\ndate: 2026-02-03\nproduct_area: editor/pages\ntitle: Bring back the old flat page list\ntext: The teamspace grouping in 3.0 might work for big companies, but I'm a team of three. I liked seeing all my pages in one list. Please give us the option to go back.\n\n---\n\nid: C005\nsource_type: complaint\ndate: 2026-01-06\nproduct_area: editor/pages\ntitle: Pages created from templates lose their icon and banner\ntext: I built a nice template with a banner and an icon, but every page I create from it is plain. The content copies over fine, just not the look.\n\n---\n\nid: C002\nsource_type: complaint\ndate: 2025-12-09\nproduct_area: editor/pages\ntitle: Duplicating a page drops the cover image\ntext: Every time I duplicate one of my project pages, the copy comes out with no cover image and no icon. I have to go back and set them up by hand each time.\n\n---\n\nid: R01-03\nsource_type: changelog\ndate: 2026-01-13\nproduct_area: editor/pages\ntitle: Duplicated pages keep their cover images\ntext: A cleaner home for your workspace\n\nFixed an issue where duplicating a page would drop its cover image and page icon. The duplicate now copies the cover, icon, and cover position along with the page content.\n\nThis also applies to duplicating pages from templates and to duplicating database rows that are open as full pages. If you duplicated pages in the past few months and noticed they were missing covers, those copies will not be repaired automatically. You can re-add the cover by opening the original page, clicking **Change cover**, and copying the image link.\n\n---\n\nid: C016\nsource_type: complaint\ndate: 2026-02-06\nproduct_area: editor/pages\ntitle: Old duplicated pages are still missing their covers\ntext: New duplicates keep their covers now, but the 30 or so pages I duplicated last fall are still blank. Is there a way to fix them all at once?\n\n---\n\nid: C027\nsource_type: complaint\ndate: 2026-03-09\nproduct_area: AI\ntitle: No way to verify an AI summary\ntext: I asked for a summary of last month's meeting notes. It looks right, but I would like links back to the actual pages so I can confirm the details before I share it.\n\n---\n\nQuestion: What problems do people have sharing pages and controlling who can see them?"
+  },
+  "output": {
+    "answer": "Based on the retrieved records, users have reported the following problems related to sharing pages and controlling who can see them:\n\n1. Difficulty listing all external guests and their access: One user complained that there is no way to generate a list of every external guest in their workspace and what they can access. Currently, they have to manually open the share menu on hundreds of pages one at a time to review access, which is inefficient for annual access reviews [C017].\n\nThere are no other records in the provided set that mention additional problems with sharing pages or controlling permissions.",
+    "cited": [
+      {
+        "id": "C017",
+        "status": "current"
+      }
+    ]
+  },
+  "cited_not_retrieved": []
+}

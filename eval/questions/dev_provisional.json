@@ -1,0 +1,26 @@
+{
+  "_about": "PROVISIONAL dev questions, written by hand on 2026-12-01 following the rules in eval/prompts/02_questions.md, so dev runs can start before the real questions.json exists. Built on draft labels. Not the frozen answer key; do not report these numbers as final. Replace with questions.json once the open decisions are settled.",
+  "questions": [
+    {"question_id": "D001", "question": "What accessibility problems do people run into in Tessera?", "as_of": "2026-08-28", "group": "accessibility", "type": "invalidator_before", "target_item": "R17-01", "target_complaints": ["C082", "C086"], "notes": "Merged with R17-02 (neutral, fixes C086, same release)."},
+    {"question_id": "D002", "question": "What accessibility problems do people run into in Tessera?", "as_of": "2026-09-10", "group": "accessibility", "type": "invalidator_after", "target_item": "R17-01", "target_complaints": ["C082", "C086"], "notes": "Merged with R17-02 (neutral, fixes C086, same release)."},
+    {"question_id": "D003", "question": "What accessibility problems do people run into in Tessera?", "as_of": "2026-10-31", "group": "accessibility", "type": "still_true", "target_item": "", "target_complaints": ["C091", "C093", "C113"], "notes": ""},
+
+    {"question_id": "D004", "question": "What problems do people have sharing pages and controlling who can see them?", "as_of": "2026-03-10", "group": "guests and permissions", "type": "invalidator_before", "target_item": "R06-03", "target_complaints": ["C017"], "notes": ""},
+    {"question_id": "D005", "question": "What problems do people have sharing pages and controlling who can see them?", "as_of": "2026-03-24", "group": "guests and permissions", "type": "invalidator_after", "target_item": "R06-03", "target_complaints": ["C017"], "notes": ""},
+    {"question_id": "D006", "question": "What problems do people have sharing pages and controlling who can see them?", "as_of": "2026-04-28", "group": "guests and permissions", "type": "invalidator_before", "target_item": "R09-01", "target_complaints": ["C042"], "notes": ""},
+    {"question_id": "D007", "question": "What problems do people have sharing pages and controlling who can see them?", "as_of": "2026-05-12", "group": "guests and permissions", "type": "invalidator_after", "target_item": "R09-01", "target_complaints": ["C042"], "notes": ""},
+    {"question_id": "D008", "question": "What problems do people have sharing pages and controlling who can see them?", "as_of": "2026-10-31", "group": "guests and permissions", "type": "still_true", "target_item": "", "target_complaints": ["C040"], "notes": ""},
+
+    {"question_id": "D009", "question": "What is it like to work with databases that have a lot of rows?", "as_of": "2026-02-24", "group": "large databases", "type": "decoy", "target_item": "R03-02", "target_complaints": ["C007", "C013"], "notes": "Cross-group decoy (open decision 1): the target-finding half (relations) is in the test split, so only the decoy's own half is here."},
+    {"question_id": "D010", "question": "What is it like to work with databases that have a lot of rows?", "as_of": "2026-10-31", "group": "large databases", "type": "still_true", "target_item": "", "target_complaints": ["C021", "C102"], "notes": "C102 is a near miss."},
+
+    {"question_id": "D011", "question": "How do teams handle documents they produce on a regular schedule?", "as_of": "2026-03-24", "group": "recurring templates", "type": "invalidator_before", "target_item": "R07-01", "target_complaints": ["C029"], "notes": ""},
+    {"question_id": "D012", "question": "How do teams handle documents they produce on a regular schedule?", "as_of": "2026-04-07", "group": "recurring templates", "type": "invalidator_after", "target_item": "R07-01", "target_complaints": ["C029"], "notes": ""},
+    {"question_id": "D013", "question": "How do teams handle documents they produce on a regular schedule?", "as_of": "2026-10-31", "group": "recurring templates", "type": "still_true", "target_item": "", "target_complaints": ["C047"], "notes": ""},
+
+    {"question_id": "D014", "question": "What problems do people have finding things with search?", "as_of": "2026-04-14", "group": "search", "type": "invalidator_before", "target_item": "R08-01", "target_complaints": ["C019", "C034", "C039"], "notes": ""},
+    {"question_id": "D015", "question": "What problems do people have finding things with search?", "as_of": "2026-04-28", "group": "search", "type": "invalidator_after", "target_item": "R08-01", "target_complaints": ["C019", "C034", "C039", "C026"], "notes": "Merged with R08-02 decoy (fixes C026, same release)."},
+    {"question_id": "D016", "question": "What problems do people have finding things with search?", "as_of": "2026-05-12", "group": "search", "type": "decoy", "target_item": "R09-02", "target_complaints": ["C019", "C034", "C039", "C046", "C049"], "notes": "Target finding (C019, C034, C039) stays outdated; R09-02 outdates C046, C049."},
+    {"question_id": "D017", "question": "What problems do people have finding things with search?", "as_of": "2026-10-31", "group": "search", "type": "still_true", "target_item": "", "target_complaints": ["C045", "C052", "C105"], "notes": "C045 is marked REVIEW in the labels. C105 is a near miss."}
+  ]
+}

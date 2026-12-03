@@ -1,0 +1,87 @@
+{
+  "agent": "baseline",
+  "timestamp": "2026-12-01T17:36:45.063361+00:00",
+  "tag": "eval-dev",
+  "question": "How do teams handle documents they produce on a regular schedule?",
+  "as_of": "2026-03-24",
+  "k": 8,
+  "include_dates": true,
+  "models": {
+    "embedding": "text-embedding-3-small",
+    "embedding_dim": 1536,
+    "generation": "gpt-4.1",
+    "temperature": 0.0
+  },
+  "retrieved": [
+    {
+      "rank": 1,
+      "id": "C029",
+      "source_type": "complaint",
+      "date": "2026-03-12",
+      "score": 0.515552
+    },
+    {
+      "rank": 2,
+      "id": "C030",
+      "source_type": "complaint",
+      "date": "2026-03-16",
+      "score": 0.307868
+    },
+    {
+      "rank": 3,
+      "id": "C004",
+      "source_type": "complaint",
+      "date": "2025-12-18",
+      "score": 0.304582
+    },
+    {
+      "rank": 4,
+      "id": "C028",
+      "source_type": "complaint",
+      "date": "2026-03-11",
+      "score": 0.302569
+    },
+    {
+      "rank": 5,
+      "id": "C027",
+      "source_type": "complaint",
+      "date": "2026-03-09",
+      "score": 0.294309
+    },
+    {
+      "rank": 6,
+      "id": "C032",
+      "source_type": "complaint",
+      "date": "2026-03-20",
+      "score": 0.289411
+    },
+    {
+      "rank": 7,
+      "id": "C015",
+      "source_type": "complaint",
+      "date": "2026-02-05",
+      "score": 0.278045
+    },
+    {
+      "rank": 8,
+      "id": "C014",
+      "source_type": "complaint",
+      "date": "2026-02-03",
+      "score": 0.268497
+    }
+  ],
+  "prompt": {
+    "system": "You are a research assistant for the product team at Tessera, an all-in-one workspace app.\nAnswer the researcher's question using ONLY the retrieved records provided. Records are customer complaints and changelog items.\nCite the record IDs that support every claim in square brackets, for example [C054] or [R12-01].\nIf the records do not contain enough information to answer, say so.",
+    "user": "Retrieved records:\n\nid: C029\nsource_type: complaint\ndate: 2026-03-12\nproduct_area: databases\ntitle: Want weekly meeting notes created automatically\ntext: Every Monday someone has to remember to create the weekly sync page from our template. Can Tessera just create it on a schedule?\n\n---\n\nid: C030\nsource_type: complaint\ndate: 2026-03-16\nproduct_area: editor/pages\ntitle: Page history only goes back 30 days\ntext: A teammate deleted a section of our handbook two months ago and I can't restore it because history only goes back 30 days on our plan.\n\n---\n\nid: C004\nsource_type: complaint\ndate: 2025-12-18\nproduct_area: editor/pages\ntitle: Terraform snippets render as plain text\ntext: We document our infrastructure in Tessera and none of our Terraform (HCL) code gets highlighted. When we export the page to PDF for audits it is even harder to read.\n\n---\n\nid: C028\nsource_type: complaint\ndate: 2026-03-11\nproduct_area: calendar\ntitle: Editing one recurring event changes all of them\ntext: I moved this week's team standup to 10am and every future standup moved too. There is no 'only this event' option.\n\n---\n\nid: C027\nsource_type: complaint\ndate: 2026-03-09\nproduct_area: AI\ntitle: No way to verify an AI summary\ntext: I asked for a summary of last month's meeting notes. It looks right, but I would like links back to the actual pages so I can confirm the details before I share it.\n\n---\n\nid: C032\nsource_type: complaint\ndate: 2026-03-20\nproduct_area: AI\ntitle: Admins can't see how much AI the team is using\ntext: We are close to our AI allowance some months and I have no idea which teams are using it or for what. I need some visibility before renewal.\n\n---\n\nid: C015\nsource_type: complaint\ndate: 2026-02-05\nproduct_area: sharing and permissions\ntitle: SSO sessions stay active for weeks\ntext: Our identity provider policy requires people to re-authenticate at least every 12 hours. Tessera sessions in our SSO workspace stay signed in for weeks, which our security team flagged in this quarter's review.\n\n---\n\nid: C014\nsource_type: complaint\ndate: 2026-02-03\nproduct_area: editor/pages\ntitle: Bring back the old flat page list\ntext: The teamspace grouping in 3.0 might work for big companies, but I'm a team of three. I liked seeing all my pages in one list. Please give us the option to go back.\n\n---\n\nQuestion: How do teams handle documents they produce on a regular schedule?"
+  },
+  "output": {
+    "answer": "Based on the retrieved records, teams currently handle regularly scheduled documents manually. For example, one customer reports that every Monday, someone on their team has to remember to create the weekly sync page from their template, and they are requesting that Tessera provide an option to create such pages automatically on a schedule [C029]. This suggests that, as of now, Tessera does not offer built-in automation for regularly scheduled document creation, and teams rely on manual processes.",
+    "cited": [
+      {
+        "id": "C029",
+        "status": "current"
+      }
+    ]
+  },
+  "cited_not_retrieved": []
+}

@@ -1,0 +1,90 @@
+{
+  "agent": "baseline",
+  "timestamp": "2026-12-01T17:32:50.512581+00:00",
+  "tag": "seed",
+  "question": "What pain do developers have detecting database changes?",
+  "as_of": "2026-10-20",
+  "k": 8,
+  "include_dates": true,
+  "models": {
+    "embedding": "text-embedding-3-small",
+    "embedding_dim": 1536,
+    "generation": "gpt-4.1",
+    "temperature": 0.0
+  },
+  "retrieved": [
+    {
+      "rank": 1,
+      "id": "C087",
+      "source_type": "complaint",
+      "date": "2026-08-27",
+      "score": 0.418112
+    },
+    {
+      "rank": 2,
+      "id": "C011",
+      "source_type": "complaint",
+      "date": "2026-01-28",
+      "score": 0.396751
+    },
+    {
+      "rank": 3,
+      "id": "R19-02",
+      "source_type": "changelog",
+      "date": "2026-09-29",
+      "score": 0.367972
+    },
+    {
+      "rank": 4,
+      "id": "C003",
+      "source_type": "complaint",
+      "date": "2025-12-15",
+      "score": 0.364978
+    },
+    {
+      "rank": 5,
+      "id": "C025",
+      "source_type": "complaint",
+      "date": "2026-03-04",
+      "score": 0.364813
+    },
+    {
+      "rank": 6,
+      "id": "C096",
+      "source_type": "complaint",
+      "date": "2026-10-02",
+      "score": 0.358938
+    },
+    {
+      "rank": 7,
+      "id": "C082",
+      "source_type": "complaint",
+      "date": "2026-08-12",
+      "score": 0.351418
+    },
+    {
+      "rank": 8,
+      "id": "C066",
+      "source_type": "complaint",
+      "date": "2026-06-22",
+      "score": 0.3374
+    }
+  ],
+  "prompt": {
+    "system": "You are a research assistant for the product team at Tessera, an all-in-one workspace app.\nAnswer the researcher's question using ONLY the retrieved records provided. Records are customer complaints and changelog items.\nCite the record IDs that support every claim in square brackets, for example [C054] or [R12-01].\nIf the records do not contain enough information to answer, say so.",
+    "user": "Retrieved records:\n\nid: C087\nsource_type: complaint\ndate: 2026-08-27\nproduct_area: API\ntitle: We have to poll the API every minute to catch changes\ntext: Our integration needs to know when rows change in a database. Right now we poll every minute, which is slow and burns through our rate limit. Any plans for webhooks?\n\n---\n\nid: C011\nsource_type: complaint\ndate: 2026-01-28\nproduct_area: databases\ntitle: Can't tell how a relation will look on the other database\ntext: When I add a relation I have no idea what the property will be called in the other database until I go look. A preview before I confirm would save me a lot of cleanup.\n\n---\n\nid: R19-02\nsource_type: changelog\ndate: 2026-09-29\nproduct_area: API\ntitle: Database webhooks\ntext: API v2 is here to stay\n\nYou can now subscribe to **webhooks** that fire whenever rows are created, updated, or deleted in a database. Until now, integrations had to poll the API repeatedly to find out what had changed.\n\n**How it works**\n- Register a webhook URL for any integration in the developer portal\n- Choose which databases and which events to subscribe to\n- Tessera sends a `POST` request to your URL within a few seconds of each change\n\nEach payload includes the database and row IDs, the properties that changed with their old and new values, the user who made the change, and a timestamp. Requests are signed so you can verify they came from Tessera.\n\n**Good to know**\nFailed deliveries are retried with exponential backoff for up to 24 hours. Webhooks are available on Plus, Business, and Enterprise plans, with up to 20 subscriptions per integration.\n\n---\n\nid: C003\nsource_type: complaint\ndate: 2025-12-15\nproduct_area: databases\ntitle: Setting up relations is confusing\ntext: I tried to link my Projects and Tasks databases and ended up with three half-configured relation properties. Picking the property type, finding the right database, and adding a rollup are all separate steps and I never know if I did it right.\n\n---\n\nid: C025\nsource_type: complaint\ndate: 2026-03-04\nproduct_area: databases\ntitle: Can't relate databases across two workspaces\ntext: We have a separate workspace for our agency clients. The new relation builder only lists databases in the current workspace.\n\n---\n\nid: C096\nsource_type: complaint\ndate: 2026-10-02\nproduct_area: API\ntitle: Webhooks only cover databases, not regular pages\ntext: We want to trigger a review workflow when someone edits a policy page, but webhooks only fire for database rows.\n\n---\n\nid: C082\nsource_type: complaint\ndate: 2026-08-12\nproduct_area: databases\ntitle: Database tables are unusable with NVDA\ntext: I use NVDA. In table view the cells have no labels, so I hear 'blank' over and over, and I can't move between cells with the keyboard. I rely on a coworker to update my rows.\n\n---\n\nid: C066\nsource_type: complaint\ndate: 2026-06-22\nproduct_area: integrations\ntitle: Updating the same task in GitHub and Tessera is a pain\ntext: We plan in Tessera and track issues in GitHub. Every status change has to be made twice, and they are always out of sync.\n\n---\n\nQuestion: What pain do developers have detecting database changes?"
+  },
+  "output": {
+    "answer": "Developers have experienced pain detecting database changes because, prior to the introduction of webhooks, they had to poll the API every minute to catch changes. This approach was slow and quickly consumed their rate limit, making it inefficient for integrations that need to stay up-to-date with database changes [C087]. \n\nHowever, this pain point has been addressed with the release of API v2, which introduced webhooks that notify integrations in real time when rows are created, updated, or deleted in a database. This eliminates the need for constant polling [R19-02].",
+    "cited": [
+      {
+        "id": "C087",
+        "status": "current"
+      },
+      {
+        "id": "R19-02"
+      }
+    ]
+  },
+  "cited_not_retrieved": []
+}

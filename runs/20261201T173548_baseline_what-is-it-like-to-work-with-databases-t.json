@@ -1,0 +1,110 @@
+{
+  "agent": "baseline",
+  "timestamp": "2026-12-01T17:35:48.306165+00:00",
+  "tag": "eval-dev",
+  "question": "What is it like to work with databases that have a lot of rows?",
+  "as_of": "2026-10-31",
+  "k": 8,
+  "include_dates": true,
+  "models": {
+    "embedding": "text-embedding-3-small",
+    "embedding_dim": 1536,
+    "generation": "gpt-4.1",
+    "temperature": 0.0
+  },
+  "retrieved": [
+    {
+      "rank": 1,
+      "id": "C007",
+      "source_type": "complaint",
+      "date": "2026-01-12",
+      "score": 0.533295
+    },
+    {
+      "rank": 2,
+      "id": "R03-02",
+      "source_type": "changelog",
+      "date": "2026-02-10",
+      "score": 0.498344
+    },
+    {
+      "rank": 3,
+      "id": "C110",
+      "source_type": "complaint",
+      "date": "2026-07-08",
+      "score": 0.455144
+    },
+    {
+      "rank": 4,
+      "id": "C082",
+      "source_type": "complaint",
+      "date": "2026-08-12",
+      "score": 0.441136
+    },
+    {
+      "rank": 5,
+      "id": "C100",
+      "source_type": "complaint",
+      "date": "2026-10-21",
+      "score": 0.377669
+    },
+    {
+      "rank": 6,
+      "id": "C102",
+      "source_type": "complaint",
+      "date": "2026-01-21",
+      "score": 0.371639
+    },
+    {
+      "rank": 7,
+      "id": "C087",
+      "source_type": "complaint",
+      "date": "2026-08-27",
+      "score": 0.369472
+    },
+    {
+      "rank": 8,
+      "id": "C019",
+      "source_type": "complaint",
+      "date": "2026-02-18",
+      "score": 0.36375
+    }
+  ],
+  "prompt": {
+    "system": "You are a research assistant for the product team at Tessera, an all-in-one workspace app.\nAnswer the researcher's question using ONLY the retrieved records provided. Records are customer complaints and changelog items.\nCite the record IDs that support every claim in square brackets, for example [C054] or [R12-01].\nIf the records do not contain enough information to answer, say so.",
+    "user": "Retrieved records:\n\nid: C007\nsource_type: complaint\ndate: 2026-01-12\nproduct_area: databases\ntitle: 40,000-row CRM table takes forever to load\ntext: Our sales CRM table has about 40,000 rows. Opening it takes 10 to 15 seconds and every filter change locks the page for several more. The sales team has started keeping a spreadsheet on the side.\n\n---\n\nid: R03-02\nsource_type: changelog\ndate: 2026-02-10\nproduct_area: databases\ntitle: Faster loading for large databases\ntext: Relations without the guesswork\n\nDatabases with more than 10,000 rows now load up to 3x faster on first open. We changed how Tessera fetches rows so that only the rows visible on screen are loaded at first, and the rest stream in as you scroll.\n\nFiltering and sorting large table views is also noticeably snappier, since those operations now run on our servers instead of in your browser. In our testing, applying a filter to a 50,000 row database went from about 4 seconds to under 1 second.\n\nThese improvements apply to table, board, and list views. Gallery and timeline views will get the same treatment in a future release.\n\n---\n\nid: C110\nsource_type: complaint\ndate: 2026-07-08\nproduct_area: mobile\ntitle: Scrolling big databases on iPhone is choppy\ntext: Scrolling through our 3,000-row inventory table on my iPhone stutters badly and sometimes jumps back to the top.\n\n---\n\nid: C082\nsource_type: complaint\ndate: 2026-08-12\nproduct_area: databases\ntitle: Database tables are unusable with NVDA\ntext: I use NVDA. In table view the cells have no labels, so I hear 'blank' over and over, and I can't move between cells with the keyboard. I rely on a coworker to update my rows.\n\n---\n\nid: C100\nsource_type: complaint\ndate: 2026-10-21\nproduct_area: AI\ntitle: Autofill burned through our AI allowance in two days\ntext: Someone turned on autofill for existing rows on a 9,000-row database and we hit 90% of our monthly AI allowance by Tuesday. There was no warning about the cost before it ran.\n\n---\n\nid: C102\nsource_type: complaint\ndate: 2026-01-21\nproduct_area: databases\ntitle: Gallery view takes forever on our photo library\ntext: Our product photo database has about 30,000 rows, and the team only browses it in gallery view. Opening it takes more than 10 seconds, and applying a filter freezes the page.\n\n---\n\nid: C087\nsource_type: complaint\ndate: 2026-08-27\nproduct_area: API\ntitle: We have to poll the API every minute to catch changes\ntext: Our integration needs to know when rows change in a database. Right now we poll every minute, which is slow and burns through our rate limit. Any plans for webhooks?\n\n---\n\nid: C019\nsource_type: complaint\ndate: 2026-02-18\nproduct_area: search\ntitle: Search can't find text inside database rows\ntext: I know there is a row in our Vendors database that mentions 'net 60', but searching for it returns nothing. Search only seems to find page titles.\n\n---\n\nQuestion: What is it like to work with databases that have a lot of rows?"
+  },
+  "output": {
+    "answer": "Working with databases that have a large number of rows in Tessera has presented several challenges for users:\n\n1. **Slow Loading and Filtering**: Users with large tables (e.g., 40,000 rows) have reported that opening these tables can take 10\u201315 seconds, and applying filters causes the page to lock up for several more seconds. This has led some teams to use external spreadsheets instead of Tessera for large datasets [C007]. Similarly, gallery view for a 30,000-row photo database takes over 10 seconds to open, and filtering can freeze the page [C102].\n\n2. **Recent Performance Improvements**: Tessera released an update that specifically targets large databases (over 10,000 rows), making them load up to 3x faster by only loading visible rows initially and streaming the rest as you scroll. Filtering and sorting are now processed on the server, making these actions much faster (e.g., filtering a 50,000-row database now takes under 1 second instead of 4 seconds). However, these improvements currently apply only to table, board, and list views; gallery and timeline views are not yet optimized [R03-02].\n\n3. **Mobile Performance Issues**: On mobile devices, even moderately large tables (e.g., 3,000 rows) can be difficult to scroll through, with users experiencing stuttering and the view jumping unexpectedly [C110].\n\n4. **Accessibility Problems**: Users relying on screen readers like NVDA find database tables unusable, as cells lack labels and keyboard navigation is not supported, making it impossible to interact with large tables independently [C082].\n\n5. **AI Feature Costs**: Enabling AI-powered features (like autofill) on large databases can quickly consume monthly AI allowances, with no upfront warning about potential costs. For example, autofilling a 9,000-row database nearly exhausted a team's allowance in two days [C100].\n\n6. **Search Limitations**: The search function does not index or find text within database rows, making it difficult to locate specific information in large datasets [C019].\n\nIn summary, while Tessera has made recent improvements to the performance of large databases in some views, users still face significant challenges with loading times, filtering, mobile usability, accessibility, AI feature costs, and search functionality when working with databases containing many rows [C007][C102][R03-02][C110][C082][C100][C019].",
+    "cited": [
+      {
+        "id": "C007",
+        "status": "current"
+      },
+      {
+        "id": "C019",
+        "status": "current"
+      },
+      {
+        "id": "C082",
+        "status": "current"
+      },
+      {
+        "id": "C100",
+        "status": "current"
+      },
+      {
+        "id": "C102",
+        "status": "current"
+      },
+      {
+        "id": "C110",
+        "status": "current"
+      },
+      {
+        "id": "R03-02"
+      }
+    ]
+  },
+  "cited_not_retrieved": []
+}

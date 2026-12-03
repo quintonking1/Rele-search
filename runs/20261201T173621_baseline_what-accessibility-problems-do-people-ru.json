@@ -1,0 +1,87 @@
+{
+  "agent": "baseline",
+  "timestamp": "2026-12-01T17:36:21.769357+00:00",
+  "tag": "eval-dev",
+  "question": "What accessibility problems do people run into in Tessera?",
+  "as_of": "2026-10-31",
+  "k": 8,
+  "include_dates": true,
+  "models": {
+    "embedding": "text-embedding-3-small",
+    "embedding_dim": 1536,
+    "generation": "gpt-4.1",
+    "temperature": 0.0
+  },
+  "retrieved": [
+    {
+      "rank": 1,
+      "id": "C092",
+      "source_type": "complaint",
+      "date": "2026-09-10",
+      "score": 0.52444
+    },
+    {
+      "rank": 2,
+      "id": "C113",
+      "source_type": "complaint",
+      "date": "2026-08-20",
+      "score": 0.523006
+    },
+    {
+      "rank": 3,
+      "id": "C069",
+      "source_type": "complaint",
+      "date": "2026-06-29",
+      "score": 0.522431
+    },
+    {
+      "rank": 4,
+      "id": "C035",
+      "source_type": "complaint",
+      "date": "2026-03-30",
+      "score": 0.510572
+    },
+    {
+      "rank": 5,
+      "id": "C057",
+      "source_type": "complaint",
+      "date": "2026-05-27",
+      "score": 0.496393
+    },
+    {
+      "rank": 6,
+      "id": "R10-01",
+      "source_type": "changelog",
+      "date": "2026-05-19",
+      "score": 0.495048
+    },
+    {
+      "rank": 7,
+      "id": "C033",
+      "source_type": "complaint",
+      "date": "2026-03-23",
+      "score": 0.493056
+    },
+    {
+      "rank": 8,
+      "id": "C066",
+      "source_type": "complaint",
+      "date": "2026-06-22",
+      "score": 0.484192
+    }
+  ],
+  "prompt": {
+    "system": "You are a research assistant for the product team at Tessera, an all-in-one workspace app.\nAnswer the researcher's question using ONLY the retrieved records provided. Records are customer complaints and changelog items.\nCite the record IDs that support every claim in square brackets, for example [C054] or [R12-01].\nIf the records do not contain enough information to answer, say so.",
+    "user": "Retrieved records:\n\nid: C092\nsource_type: complaint\ndate: 2026-09-10\nproduct_area: AI\ntitle: Tessera AI takes 8+ seconds to start answering\ntext: We have around 120,000 pages. Every Q&A question sits on 'Searching your workspace' for eight seconds or more before any text appears.\n\n---\n\nid: C113\nsource_type: complaint\ndate: 2026-08-20\nproduct_area: databases\ntitle: Gallery view can't be used with a keyboard\ntext: I navigate Tessera entirely by keyboard. In gallery view I can't move between cards or open one without a mouse, and my screen reader announces nothing.\n\n---\n\nid: C069\nsource_type: complaint\ndate: 2026-06-29\nproduct_area: mobile\ntitle: App takes ages to open\ntext: Every time I tap the Tessera icon I stare at a loading screen for several seconds before my page appears. I usually just open the website instead.\n\n---\n\nid: C035\nsource_type: complaint\ndate: 2026-03-30\nproduct_area: mobile\ntitle: Can't open anything on a plane\ntext: I prepared my talk notes in Tessera and then couldn't open them on the flight because there was no connection. The app just shows a spinner.\n\n---\n\nid: C057\nsource_type: complaint\ndate: 2026-05-27\nproduct_area: calendar\ntitle: Task deadlines don't show on Tessera Calendar\ntext: Our tasks database has due dates, but none of them show up on Tessera Calendar. I have to check two places to see what my week looks like.\n\n---\n\nid: R10-01\nsource_type: changelog\ndate: 2026-05-19\nproduct_area: mobile\ntitle: Offline pages on iOS and Android\ntext: Work offline on mobile\n\nTessera now works without a connection on iOS and Android. Until now, opening a page on mobile required a network connection, which made Tessera hard to rely on during flights, commutes, or anywhere with weak signal.\n\n**How it works**\n- Tap **\u22ef \u2192 Available offline** on any page to download it to your device, along with its images and attachments\n- Recently opened pages (up to your last 50) are also cached automatically\n- Offline pages can be read and edited without a connection\n- Changes sync automatically when you're back online, and an indicator at the top of each page shows its sync status\n\n**Good to know**\nIf someone else edits the same block while you're offline, Tessera keeps both versions and asks you which to keep when you reconnect. Databases can be made available offline too, though views with more than 5,000 rows will only download the first 5,000. Offline pages are stored encrypted on your device and are removed when you sign out.\n\n---\n\nid: C033\nsource_type: complaint\ndate: 2026-03-23\nproduct_area: integrations\ntitle: No Microsoft Teams integration\ntext: Our company runs on Microsoft Teams, not Slack. We can't get any Tessera notifications where people actually work.\n\n---\n\nid: C066\nsource_type: complaint\ndate: 2026-06-22\nproduct_area: integrations\ntitle: Updating the same task in GitHub and Tessera is a pain\ntext: We plan in Tessera and track issues in GitHub. Every status change has to be made twice, and they are always out of sync.\n\n---\n\nQuestion: What accessibility problems do people run into in Tessera?"
+  },
+  "output": {
+    "answer": "Based on the retrieved records, a reported accessibility problem in Tessera is that the Gallery view cannot be used with a keyboard. Users are unable to move between cards or open one without a mouse, and screen readers do not announce anything in this view, making it inaccessible for keyboard and screen reader users [C113].",
+    "cited": [
+      {
+        "id": "C113",
+        "status": "current"
+      }
+    ]
+  },
+  "cited_not_retrieved": []
+}

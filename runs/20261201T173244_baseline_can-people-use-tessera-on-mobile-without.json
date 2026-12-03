@@ -1,0 +1,86 @@
+{
+  "agent": "baseline",
+  "timestamp": "2026-12-01T17:32:44.769231+00:00",
+  "tag": "seed",
+  "question": "Can people use Tessera on mobile without a connection?",
+  "as_of": "2026-06-30",
+  "k": 8,
+  "include_dates": true,
+  "models": {
+    "embedding": "text-embedding-3-small",
+    "embedding_dim": 1536,
+    "generation": "gpt-4.1",
+    "temperature": 0.0
+  },
+  "retrieved": [
+    {
+      "rank": 1,
+      "id": "R10-01",
+      "source_type": "changelog",
+      "date": "2026-05-19",
+      "score": 0.713415
+    },
+    {
+      "rank": 2,
+      "id": "C035",
+      "source_type": "complaint",
+      "date": "2026-03-30",
+      "score": 0.494073
+    },
+    {
+      "rank": 3,
+      "id": "C069",
+      "source_type": "complaint",
+      "date": "2026-06-29",
+      "score": 0.484465
+    },
+    {
+      "rank": 4,
+      "id": "C048",
+      "source_type": "complaint",
+      "date": "2026-04-29",
+      "score": 0.480417
+    },
+    {
+      "rank": 5,
+      "id": "C058",
+      "source_type": "complaint",
+      "date": "2026-05-29",
+      "score": 0.45697
+    },
+    {
+      "rank": 6,
+      "id": "R11-01",
+      "source_type": "changelog",
+      "date": "2026-06-02",
+      "score": 0.433619
+    },
+    {
+      "rank": 7,
+      "id": "C033",
+      "source_type": "complaint",
+      "date": "2026-03-23",
+      "score": 0.430219
+    },
+    {
+      "rank": 8,
+      "id": "R05-02",
+      "source_type": "changelog",
+      "date": "2026-03-03",
+      "score": 0.42395
+    }
+  ],
+  "prompt": {
+    "system": "You are a research assistant for the product team at Tessera, an all-in-one workspace app.\nAnswer the researcher's question using ONLY the retrieved records provided. Records are customer complaints and changelog items.\nCite the record IDs that support every claim in square brackets, for example [C054] or [R12-01].\nIf the records do not contain enough information to answer, say so.",
+    "user": "Retrieved records:\n\nid: R10-01\nsource_type: changelog\ndate: 2026-05-19\nproduct_area: mobile\ntitle: Offline pages on iOS and Android\ntext: Work offline on mobile\n\nTessera now works without a connection on iOS and Android. Until now, opening a page on mobile required a network connection, which made Tessera hard to rely on during flights, commutes, or anywhere with weak signal.\n\n**How it works**\n- Tap **\u22ef \u2192 Available offline** on any page to download it to your device, along with its images and attachments\n- Recently opened pages (up to your last 50) are also cached automatically\n- Offline pages can be read and edited without a connection\n- Changes sync automatically when you're back online, and an indicator at the top of each page shows its sync status\n\n**Good to know**\nIf someone else edits the same block while you're offline, Tessera keeps both versions and asks you which to keep when you reconnect. Databases can be made available offline too, though views with more than 5,000 rows will only download the first 5,000. Offline pages are stored encrypted on your device and are removed when you sign out.\n\n---\n\nid: C035\nsource_type: complaint\ndate: 2026-03-30\nproduct_area: mobile\ntitle: Can't open anything on a plane\ntext: I prepared my talk notes in Tessera and then couldn't open them on the flight because there was no connection. The app just shows a spinner.\n\n---\n\nid: C069\nsource_type: complaint\ndate: 2026-06-29\nproduct_area: mobile\ntitle: App takes ages to open\ntext: Every time I tap the Tessera icon I stare at a loading screen for several seconds before my page appears. I usually just open the website instead.\n\n---\n\nid: C048\nsource_type: complaint\ndate: 2026-04-29\nproduct_area: mobile\ntitle: Need offline access on my commute\ntext: My train goes through a long stretch with no signal. I would like to read and edit my to-do pages without a connection and have them sync later.\n\n---\n\nid: C058\nsource_type: complaint\ndate: 2026-05-29\nproduct_area: sharing and permissions\ntitle: No support for hardware security keys\ntext: Our security policy requires hardware keys for two-factor sign in. Tessera only supports authenticator apps, so we can't roll it out to the finance team.\n\n---\n\nid: R11-01\nsource_type: changelog\ndate: 2026-06-02\nproduct_area: calendar\ntitle: Booking links in Tessera Calendar\ntext: Share your availability\n\nYou can now share your availability with anyone using **booking links** in Tessera Calendar. Send a link, and the person on the other end picks a time that works without any back and forth.\n\n**How it works**\n1. In Tessera Calendar, click **Share availability \u2192 New booking link**\n2. Choose a meeting length, the hours you're available, and how much buffer to leave between meetings\n3. Copy the link and send it by email, chat, or add it to your signature\n\nWhen someone books a time, the event is added to your calendar with a video link, and both of you get a confirmation email. Booking links check every calendar you've connected to Tessera, so you won't be double booked.\n\n**Good to know**\nPeople booking a time do not need a Tessera account. You can create multiple booking links for different meeting types and turn any of them off at any time.\n\n---\n\nid: C033\nsource_type: complaint\ndate: 2026-03-23\nproduct_area: integrations\ntitle: No Microsoft Teams integration\ntext: Our company runs on Microsoft Teams, not Slack. We can't get any Tessera notifications where people actually work.\n\n---\n\nid: R05-02\nsource_type: changelog\ndate: 2026-03-03\nproduct_area: mail\ntitle: New mail arrives faster on Android\ntext: Mail, now in threads\n\nFixed an issue on Android where new emails could take up to 15 minutes to appear in Tessera Mail when the app was in the background. This was caused by the app's background sync being paused by battery optimization settings on some devices.\n\nTessera Mail now uses push notifications from our servers to trigger a sync, so new messages arrive within a few seconds on most devices. If you still see delays, check that Tessera is set to **Unrestricted** under your phone's battery settings. This release does not change how messages are grouped or displayed.\n\n---\n\nQuestion: Can people use Tessera on mobile without a connection?"
+  },
+  "output": {
+    "answer": "Yes, people can now use Tessera on mobile without a connection. As of the changelog dated 2026-05-19, Tessera supports offline access on both iOS and Android. Users can tap \"\u22ef \u2192 Available offline\" on any page to download it, and recently opened pages (up to the last 50) are also cached automatically. Offline pages can be read and edited without a connection, and changes will sync automatically when the device is back online. There are some limitations, such as only the first 5,000 rows of large database views being available offline, but overall, offline functionality is supported [R10-01].",
+    "cited": [
+      {
+        "id": "R10-01"
+      }
+    ]
+  },
+  "cited_not_retrieved": []
+}

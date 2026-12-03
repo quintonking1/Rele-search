@@ -1,0 +1,94 @@
+{
+  "agent": "baseline",
+  "timestamp": "2026-12-01T17:35:43.968610+00:00",
+  "tag": "eval-dev",
+  "question": "What is it like to work with databases that have a lot of rows?",
+  "as_of": "2026-02-24",
+  "k": 8,
+  "include_dates": true,
+  "models": {
+    "embedding": "text-embedding-3-small",
+    "embedding_dim": 1536,
+    "generation": "gpt-4.1",
+    "temperature": 0.0
+  },
+  "retrieved": [
+    {
+      "rank": 1,
+      "id": "C007",
+      "source_type": "complaint",
+      "date": "2026-01-12",
+      "score": 0.533295
+    },
+    {
+      "rank": 2,
+      "id": "R03-02",
+      "source_type": "changelog",
+      "date": "2026-02-10",
+      "score": 0.498344
+    },
+    {
+      "rank": 3,
+      "id": "C102",
+      "source_type": "complaint",
+      "date": "2026-01-21",
+      "score": 0.371639
+    },
+    {
+      "rank": 4,
+      "id": "C019",
+      "source_type": "complaint",
+      "date": "2026-02-18",
+      "score": 0.36375
+    },
+    {
+      "rank": 5,
+      "id": "C006",
+      "source_type": "complaint",
+      "date": "2026-01-08",
+      "score": 0.341302
+    },
+    {
+      "rank": 6,
+      "id": "C003",
+      "source_type": "complaint",
+      "date": "2025-12-15",
+      "score": 0.336379
+    },
+    {
+      "rank": 7,
+      "id": "C011",
+      "source_type": "complaint",
+      "date": "2026-01-28",
+      "score": 0.334499
+    },
+    {
+      "rank": 8,
+      "id": "R02-02",
+      "source_type": "changelog",
+      "date": "2026-01-27",
+      "score": 0.325686
+    }
+  ],
+  "prompt": {
+    "system": "You are a research assistant for the product team at Tessera, an all-in-one workspace app.\nAnswer the researcher's question using ONLY the retrieved records provided. Records are customer complaints and changelog items.\nCite the record IDs that support every claim in square brackets, for example [C054] or [R12-01].\nIf the records do not contain enough information to answer, say so.",
+    "user": "Retrieved records:\n\nid: C007\nsource_type: complaint\ndate: 2026-01-12\nproduct_area: databases\ntitle: 40,000-row CRM table takes forever to load\ntext: Our sales CRM table has about 40,000 rows. Opening it takes 10 to 15 seconds and every filter change locks the page for several more. The sales team has started keeping a spreadsheet on the side.\n\n---\n\nid: R03-02\nsource_type: changelog\ndate: 2026-02-10\nproduct_area: databases\ntitle: Faster loading for large databases\ntext: Relations without the guesswork\n\nDatabases with more than 10,000 rows now load up to 3x faster on first open. We changed how Tessera fetches rows so that only the rows visible on screen are loaded at first, and the rest stream in as you scroll.\n\nFiltering and sorting large table views is also noticeably snappier, since those operations now run on our servers instead of in your browser. In our testing, applying a filter to a 50,000 row database went from about 4 seconds to under 1 second.\n\nThese improvements apply to table, board, and list views. Gallery and timeline views will get the same treatment in a future release.\n\n---\n\nid: C102\nsource_type: complaint\ndate: 2026-01-21\nproduct_area: databases\ntitle: Gallery view takes forever on our photo library\ntext: Our product photo database has about 30,000 rows, and the team only browses it in gallery view. Opening it takes more than 10 seconds, and applying a filter freezes the page.\n\n---\n\nid: C019\nsource_type: complaint\ndate: 2026-02-18\nproduct_area: search\ntitle: Search can't find text inside database rows\ntext: I know there is a row in our Vendors database that mentions 'net 60', but searching for it returns nothing. Search only seems to find page titles.\n\n---\n\nid: C006\nsource_type: complaint\ndate: 2026-01-08\nproduct_area: editor/pages\ntitle: Windows app crashes when pasting a spreadsheet\ntext: I copied about 800 rows from Excel and pasted them into a page. The Windows app froze and then closed. I lost a few minutes of edits. It happens every time with big tables.\n\n---\n\nid: C003\nsource_type: complaint\ndate: 2025-12-15\nproduct_area: databases\ntitle: Setting up relations is confusing\ntext: I tried to link my Projects and Tasks databases and ended up with three half-configured relation properties. Picking the property type, finding the right database, and adding a rollup are all separate steps and I never know if I did it right.\n\n---\n\nid: C011\nsource_type: complaint\ndate: 2026-01-28\nproduct_area: databases\ntitle: Can't tell how a relation will look on the other database\ntext: When I add a relation I have no idea what the property will be called in the other database until I go look. A preview before I confirm would save me a lot of cleanup.\n\n---\n\nid: R02-02\nsource_type: changelog\ndate: 2026-01-27\nproduct_area: editor/pages\ntitle: Windows app no longer crashes on large pastes\ntext: Sidebar fixes and polish\n\nFixed a crash in the Windows desktop app that occurred when pasting large tables (roughly 500 rows or more) copied from Excel or Google Sheets.\n\nLarge pastes are now processed in the background, and a progress indicator appears in the bottom corner of the page while the table is created. You can keep editing other parts of the page while this happens. If a paste takes longer than 30 seconds, Tessera will offer to import it as a new database instead, which handles very large tables more efficiently.\n\n---\n\nQuestion: What is it like to work with databases that have a lot of rows?"
+  },
+  "output": {
+    "answer": "Working with databases that have a large number of rows in Tessera has historically been challenging, but recent improvements have addressed some of these issues.\n\nPreviously, users reported that opening large tables (e.g., a 40,000-row CRM table) could take 10 to 15 seconds, and applying filters would lock the page for several more seconds. This led some teams to use external spreadsheets instead of Tessera for large datasets [C007]. Similarly, users browsing a 30,000-row photo library in gallery view experienced opening times of more than 10 seconds, and filtering would freeze the page [C102].\n\nHowever, a recent update has significantly improved the experience for large databases (over 10,000 rows) in table, board, and list views. Now, only the rows visible on screen are loaded initially, with the rest streaming in as you scroll. Filtering and sorting are also much faster, as these operations now run on Tessera\u2019s servers rather than in the browser. For example, filtering a 50,000-row database went from about 4 seconds to under 1 second in internal testing. These improvements do not yet apply to gallery and timeline views, which are still slower [R03-02].\n\nIn summary, working with large databases in Tessera is now much smoother in most views, with faster loading and filtering, but gallery and timeline views still suffer from slow performance and freezing [C007][C102][R03-02].",
+    "cited": [
+      {
+        "id": "C007",
+        "status": "current"
+      },
+      {
+        "id": "C102",
+        "status": "current"
+      },
+      {
+        "id": "R03-02"
+      }
+    ]
+  },
+  "cited_not_retrieved": []
+}

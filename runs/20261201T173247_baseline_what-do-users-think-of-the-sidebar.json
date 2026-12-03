@@ -1,0 +1,101 @@
+{
+  "agent": "baseline",
+  "timestamp": "2026-12-01T17:32:47.614916+00:00",
+  "tag": "seed",
+  "question": "What do users think of the sidebar?",
+  "as_of": "2026-09-01",
+  "k": 8,
+  "include_dates": true,
+  "models": {
+    "embedding": "text-embedding-3-small",
+    "embedding_dim": 1536,
+    "generation": "gpt-4.1",
+    "temperature": 0.0
+  },
+  "retrieved": [
+    {
+      "rank": 1,
+      "id": "R16-01",
+      "source_type": "changelog",
+      "date": "2026-08-18",
+      "score": 0.575072
+    },
+    {
+      "rank": 2,
+      "id": "R01-01",
+      "source_type": "changelog",
+      "date": "2026-01-13",
+      "score": 0.56933
+    },
+    {
+      "rank": 3,
+      "id": "R02-01",
+      "source_type": "changelog",
+      "date": "2026-01-27",
+      "score": 0.561515
+    },
+    {
+      "rank": 4,
+      "id": "C111",
+      "source_type": "complaint",
+      "date": "2026-08-04",
+      "score": 0.558421
+    },
+    {
+      "rank": 5,
+      "id": "C061",
+      "source_type": "complaint",
+      "date": "2026-06-08",
+      "score": 0.528021
+    },
+    {
+      "rank": 6,
+      "id": "C008",
+      "source_type": "complaint",
+      "date": "2026-01-15",
+      "score": 0.462505
+    },
+    {
+      "rank": 7,
+      "id": "C055",
+      "source_type": "complaint",
+      "date": "2026-05-21",
+      "score": 0.425539
+    },
+    {
+      "rank": 8,
+      "id": "R12-02",
+      "source_type": "changelog",
+      "date": "2026-06-16",
+      "score": 0.425465
+    }
+  ],
+  "prompt": {
+    "system": "You are a research assistant for the product team at Tessera, an all-in-one workspace app.\nAnswer the researcher's question using ONLY the retrieved records provided. Records are customer complaints and changelog items.\nCite the record IDs that support every claim in square brackets, for example [C054] or [R12-01].\nIf the records do not contain enough information to answer, say so.",
+    "user": "Retrieved records:\n\nid: R16-01\nsource_type: changelog\ndate: 2026-08-18\nproduct_area: editor/pages\ntitle: Compact sidebar layout\ntext: Your sidebar, your way\n\nBased on your feedback since 3.0, you can now switch to a **compact sidebar** that shows all of your pages in a single flat list, similar to the layout before the redesign.\n\n**What's included**\n- All pages appear in one alphabetical or manually ordered list, without teamspace headers\n- Favorites remain pinned at the top\n- A small colored dot next to each page shows which teamspace it belongs to\n- Drag and drop still works for reordering pages and moving them under other pages\n\n**Good to know**\nTeamspace grouping remains the default for new members. Switching layouts only changes how the sidebar looks for you. It does not move pages or change any permissions. Toggle between layouts in **Settings \u2192 Appearance \u2192 Sidebar**.\n\n---\n\nid: R01-01\nsource_type: changelog\ndate: 2026-01-13\nproduct_area: editor/pages\ntitle: Redesigned sidebar\ntext: A cleaner home for your workspace\n\nThe sidebar has been rebuilt from the ground up. As workspaces grew, a single flat list of pages became hard to scan, so we reorganized it around how teams actually work.\n\n**What's new**\n- Pages are now grouped by **teamspace**, with each teamspace collapsible on its own\n- A dedicated **Favorites** section sits at the top, so the pages you open most are always one click away\n- **Private** pages live in their own area below your teamspaces\n- Drag a page from one teamspace to another directly in the sidebar to move it\n\n**What's changed**\nThe old flat page list has been retired. Existing pages were sorted into teamspaces automatically based on where they were shared. Pages that were not shared with any teamspace now appear under Private.\n\n**Good to know**\nWorkspace owners can reorder teamspaces for everyone in **Settings \u2192 Teamspaces**. Individual members can still collapse or hide teamspaces they don't use.\n\n---\n\nid: R02-01\nsource_type: changelog\ndate: 2026-01-27\nproduct_area: editor/pages\ntitle: Sidebar remembers collapsed sections\ntext: Sidebar fixes and polish\n\nSince 3.0, some of you noticed that sections you collapsed in the sidebar would expand again every time you reloaded Tessera. The sidebar now remembers which teamspaces and sections you collapsed, and keeps them that way across sessions and devices.\n\nWe also fixed two smaller sidebar issues:\n- Dragging a page onto a collapsed teamspace now expands it after a short pause, so you can drop the page in the right spot\n- The Favorites section no longer flickers when a favorited page is renamed by someone else\n\nThe sidebar layout itself has not changed in this release.\n\n---\n\nid: C111\nsource_type: complaint\ndate: 2026-08-04\nproduct_area: editor/pages\ntitle: iPhone sidebar is just a stack of teamspace headers\ntext: On my iPhone the sidebar is a long stack of teamspace headers, and I have to expand each one to find a page. A simple flat list of pages would be much faster.\n\n---\n\nid: C061\nsource_type: complaint\ndate: 2026-06-08\nproduct_area: editor/pages\ntitle: Teamspace grouping wastes space in the sidebar\ntext: Half my sidebar is teamspace headers. I just want a simple list of pages like before.\n\n---\n\nid: C008\nsource_type: complaint\ndate: 2026-01-15\nproduct_area: editor/pages\ntitle: Sidebar sections keep expanding after reload\ntext: Since the new sidebar came out, I collapse the teamspaces I never use and they all pop open again the next time I load Tessera. With 14 teamspaces this makes the sidebar useless.\n\n---\n\nid: C055\nsource_type: complaint\ndate: 2026-05-21\nproduct_area: editor/pages\ntitle: The / menu is a giant list and new teammates get lost\ntext: When new people join our workspace they type / and scroll through 60 options with no idea what most of them do. Some grouping or descriptions would help a lot.\n\n---\n\nid: R12-02\nsource_type: changelog\ndate: 2026-06-16\nproduct_area: editor/pages\ntitle: Reorganized slash menu\ntext: A simpler way to upgrade\n\nThe `/` menu has been reorganized. With more than 60 block types available, the old single list had become long and hard to browse, especially for people new to Tessera.\n\n**What's new**\n- Blocks are grouped into categories: **Basic**, **Media**, **Database**, **Embeds**, and **AI**\n- Your most used blocks appear at the top in a **Suggested** section\n- Each block shows a short visual preview and a one-line description, so you know what you're adding before you add it\n- Keyboard shortcuts for each block are listed next to its name\n\n**Good to know**\nTyping after the `/` still filters the full list instantly, so if you already know what you want, nothing has changed for you. Turn off previews in **Settings \u2192 Editor** if you prefer a more compact menu.\n\n---\n\nQuestion: What do users think of the sidebar?"
+  },
+  "output": {
+    "answer": "Users have expressed several complaints about the sidebar:\n\n1. The teamspace grouping in the sidebar wastes space, with users stating that half the sidebar is taken up by teamspace headers. They prefer a simple flat list of pages like before the redesign [C061].\n2. On mobile devices, specifically iPhones, the sidebar appears as a long stack of teamspace headers, requiring users to expand each one to find a page. Users find this cumbersome and would prefer a flat list for faster access [C111].\n3. After the sidebar redesign, users reported that collapsed teamspace sections would expand again after reloading Tessera, making the sidebar difficult to use, especially for those with many teamspaces [C008].\n\nThese complaints led to product changes, such as the introduction of a compact sidebar layout that allows users to switch back to a flat list of pages, addressing the concerns about wasted space and navigation difficulty [R16-01]. Additionally, the sidebar was updated to remember collapsed sections across sessions and devices, resolving the issue of unwanted expansion after reloads [R02-01].",
+    "cited": [
+      {
+        "id": "C008",
+        "status": "current"
+      },
+      {
+        "id": "C061",
+        "status": "current"
+      },
+      {
+        "id": "C111",
+        "status": "current"
+      },
+      {
+        "id": "R02-01"
+      },
+      {
+        "id": "R16-01"
+      }
+    ]
+  },
+  "cited_not_retrieved": []
+}

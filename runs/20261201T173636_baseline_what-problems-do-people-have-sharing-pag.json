@@ -1,0 +1,95 @@
+{
+  "agent": "baseline",
+  "timestamp": "2026-12-01T17:36:36.776537+00:00",
+  "tag": "eval-dev",
+  "question": "What problems do people have sharing pages and controlling who can see them?",
+  "as_of": "2026-10-31",
+  "k": 8,
+  "include_dates": true,
+  "models": {
+    "embedding": "text-embedding-3-small",
+    "embedding_dim": 1536,
+    "generation": "gpt-4.1",
+    "temperature": 0.0
+  },
+  "retrieved": [
+    {
+      "rank": 1,
+      "id": "R09-01",
+      "source_type": "changelog",
+      "date": "2026-05-05",
+      "score": 0.420151
+    },
+    {
+      "rank": 2,
+      "id": "C040",
+      "source_type": "complaint",
+      "date": "2026-04-09",
+      "score": 0.405673
+    },
+    {
+      "rank": 3,
+      "id": "C017",
+      "source_type": "complaint",
+      "date": "2026-02-09",
+      "score": 0.353517
+    },
+    {
+      "rank": 4,
+      "id": "C042",
+      "source_type": "complaint",
+      "date": "2026-04-14",
+      "score": 0.347247
+    },
+    {
+      "rank": 5,
+      "id": "R06-03",
+      "source_type": "changelog",
+      "date": "2026-03-17",
+      "score": 0.335671
+    },
+    {
+      "rank": 6,
+      "id": "C068",
+      "source_type": "complaint",
+      "date": "2026-06-26",
+      "score": 0.328013
+    },
+    {
+      "rank": 7,
+      "id": "R11-02",
+      "source_type": "changelog",
+      "date": "2026-06-02",
+      "score": 0.327543
+    },
+    {
+      "rank": 8,
+      "id": "R01-01",
+      "source_type": "changelog",
+      "date": "2026-01-13",
+      "score": 0.323269
+    }
+  ],
+  "prompt": {
+    "system": "You are a research assistant for the product team at Tessera, an all-in-one workspace app.\nAnswer the researcher's question using ONLY the retrieved records provided. Records are customer complaints and changelog items.\nCite the record IDs that support every claim in square brackets, for example [C054] or [R12-01].\nIf the records do not contain enough information to answer, say so.",
+    "user": "Retrieved records:\n\nid: R09-01\nsource_type: changelog\ndate: 2026-05-05\nproduct_area: sharing and permissions\ntitle: Permissions preview when moving pages\ntext: Know before you move\n\nWhen you move a page into a different teamspace or under a different parent page, its permissions can change. Pages inherit access from wherever they live, so moving a private draft into a shared teamspace could make it visible to dozens of people.\n\nTessera now shows a **permissions preview** before any move that would change who can see a page:\n- A summary of who will gain access and who will lose it\n- A list of any guests or public links that will be affected\n- An option to **keep current permissions**, which moves the page but locks its access to what it was before\n\nThe preview appears whether you move a page by dragging it in the sidebar, using **Move to**, or changing its parent in a database. Moves that don't change access happen instantly, just like before.\n\n---\n\nid: C040\nsource_type: complaint\ndate: 2026-04-09\nproduct_area: sharing and permissions\ntitle: Guest audit doesn't show public web links\ntext: The guest list is a big help, but it doesn't show pages that are published to the web with a public link, which is the bigger risk for us.\n\n---\n\nid: C017\nsource_type: complaint\ndate: 2026-02-09\nproduct_area: sharing and permissions\ntitle: No way to list every guest in our workspace\ntext: For our annual access review I need a list of every external guest and what they can reach. Right now I have to open the share menu on hundreds of pages one at a time.\n\n---\n\nid: C042\nsource_type: complaint\ndate: 2026-04-14\nproduct_area: sharing and permissions\ntitle: Moving a private draft made it visible to the whole company\ntext: A manager dragged a private performance review draft into the All Hands teamspace by accident. It inherited the teamspace permissions and about 200 people could see it. There was no warning at all.\n\n---\n\nid: R06-03\nsource_type: changelog\ndate: 2026-03-17\nproduct_area: sharing and permissions\ntitle: Guest access audit\ntext: Tessera AI, now with sources\n\nAdmins can now see every guest in the workspace in one place. Previously, finding out who had guest access meant opening each page's share menu one at a time.\n\nThe new **Guest access** page in **Settings \u2192 People \u2192 Guests** shows:\n- Every guest in the workspace and the email domain they belong to\n- Each page or teamspace they can reach, with their permission level (view, comment, or edit)\n- When they last visited the workspace\n- Who invited them\n\n**Taking action**\nSelect one or more guests to remove their access in bulk, or change their permission level across every page at once. You can also export the full list as a CSV for security reviews. Guests are notified by email when their access is removed.\n\n---\n\nid: C068\nsource_type: complaint\ndate: 2026-06-26\nproduct_area: calendar\ntitle: Booking links aren't available on Free\ntext: I saw the booking links announcement, but when I click Share availability it says I need Plus. I only need one link.\n\n---\n\nid: R11-02\nsource_type: changelog\ndate: 2026-06-02\nproduct_area: billing and plans\ntitle: FAQ on the plan comparison page\ntext: Share your availability\n\nThe plan comparison page now includes a **Frequently asked questions** section below the plan table. It covers the questions we hear most from people deciding whether to upgrade:\n- What happens to my content if I downgrade later\n- How guests and members are counted toward seats\n- Whether AI is included in each plan\n- How education and nonprofit discounts work\n\nWe also added short tooltips to a handful of features in the plan table, such as teamspace permissions and page history, explaining what they do. The upgrade flow itself has not changed in this release, and pricing is the same.\n\n---\n\nid: R01-01\nsource_type: changelog\ndate: 2026-01-13\nproduct_area: editor/pages\ntitle: Redesigned sidebar\ntext: A cleaner home for your workspace\n\nThe sidebar has been rebuilt from the ground up. As workspaces grew, a single flat list of pages became hard to scan, so we reorganized it around how teams actually work.\n\n**What's new**\n- Pages are now grouped by **teamspace**, with each teamspace collapsible on its own\n- A dedicated **Favorites** section sits at the top, so the pages you open most are always one click away\n- **Private** pages live in their own area below your teamspaces\n- Drag a page from one teamspace to another directly in the sidebar to move it\n\n**What's changed**\nThe old flat page list has been retired. Existing pages were sorted into teamspaces automatically based on where they were shared. Pages that were not shared with any teamspace now appear under Private.\n\n**Good to know**\nWorkspace owners can reorder teamspaces for everyone in **Settings \u2192 Teamspaces**. Individual members can still collapse or hide teamspaces they don't use.\n\n---\n\nQuestion: What problems do people have sharing pages and controlling who can see them?"
+  },
+  "output": {
+    "answer": "Users have reported several problems related to sharing pages and controlling visibility in Tessera:\n\n1. Accidental Over-Sharing When Moving Pages: Users have experienced situations where moving a private page into a shared teamspace unintentionally made sensitive content visible to a much larger audience. For example, a manager accidentally moved a private performance review draft into a public teamspace, making it accessible to about 200 people without any warning [C042].\n\n2. Lack of Visibility into Guest and Public Link Access: Users find it difficult to audit who has access to their workspace. One complaint highlights the inability to generate a comprehensive list of all external guests and the pages they can access, requiring manual checking of each page's share menu [C017]. Another user notes that the guest audit feature does not show which pages are published to the web via public links, which they consider a bigger security risk [C040].\n\nThese issues indicate that users struggle with both accidental permission changes during page moves and insufficient tools for auditing and managing external and public access to their content.",
+    "cited": [
+      {
+        "id": "C017",
+        "status": "current"
+      },
+      {
+        "id": "C040",
+        "status": "current"
+      },
+      {
+        "id": "C042",
+        "status": "current"
+      }
+    ]
+  },
+  "cited_not_retrieved": []
+}

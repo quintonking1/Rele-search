@@ -1,0 +1,90 @@
+{
+  "agent": "baseline",
+  "timestamp": "2026-12-01T17:36:47.848336+00:00",
+  "tag": "eval-dev",
+  "question": "How do teams handle documents they produce on a regular schedule?",
+  "as_of": "2026-04-07",
+  "k": 8,
+  "include_dates": true,
+  "models": {
+    "embedding": "text-embedding-3-small",
+    "embedding_dim": 1536,
+    "generation": "gpt-4.1",
+    "temperature": 0.0
+  },
+  "retrieved": [
+    {
+      "rank": 1,
+      "id": "C029",
+      "source_type": "complaint",
+      "date": "2026-03-12",
+      "score": 0.515559
+    },
+    {
+      "rank": 2,
+      "id": "R07-01",
+      "source_type": "changelog",
+      "date": "2026-03-31",
+      "score": 0.38866
+    },
+    {
+      "rank": 3,
+      "id": "C034",
+      "source_type": "complaint",
+      "date": "2026-03-26",
+      "score": 0.372676
+    },
+    {
+      "rank": 4,
+      "id": "C030",
+      "source_type": "complaint",
+      "date": "2026-03-16",
+      "score": 0.307864
+    },
+    {
+      "rank": 5,
+      "id": "C004",
+      "source_type": "complaint",
+      "date": "2025-12-18",
+      "score": 0.304577
+    },
+    {
+      "rank": 6,
+      "id": "C028",
+      "source_type": "complaint",
+      "date": "2026-03-11",
+      "score": 0.302579
+    },
+    {
+      "rank": 7,
+      "id": "C027",
+      "source_type": "complaint",
+      "date": "2026-03-09",
+      "score": 0.294329
+    },
+    {
+      "rank": 8,
+      "id": "C032",
+      "source_type": "complaint",
+      "date": "2026-03-20",
+      "score": 0.289403
+    }
+  ],
+  "prompt": {
+    "system": "You are a research assistant for the product team at Tessera, an all-in-one workspace app.\nAnswer the researcher's question using ONLY the retrieved records provided. Records are customer complaints and changelog items.\nCite the record IDs that support every claim in square brackets, for example [C054] or [R12-01].\nIf the records do not contain enough information to answer, say so.",
+    "user": "Retrieved records:\n\nid: C029\nsource_type: complaint\ndate: 2026-03-12\nproduct_area: databases\ntitle: Want weekly meeting notes created automatically\ntext: Every Monday someone has to remember to create the weekly sync page from our template. Can Tessera just create it on a schedule?\n\n---\n\nid: R07-01\nsource_type: changelog\ndate: 2026-03-31\nproduct_area: databases\ntitle: Repeating database templates\ntext: Repeating templates and AI insights\n\nDatabase templates can now create new rows **on a schedule**. If your team adds the same weekly sync notes, monthly report, or daily standup page over and over, Tessera can now do it for you.\n\n**How it works**\n1. Open a database template and click **Repeat**\n2. Choose how often: daily, weekly on specific days, monthly, or yearly\n3. Pick the time the new row should be created, and in which timezone\n\nEach new row is created with the template's content and property values filled in. Date properties can be set to the date the row was created, so a weekly meeting page is automatically dated correctly.\n\n**Good to know**\nRepeating templates are available on Plus, Business, and Enterprise plans. You can pause or edit a schedule at any time without affecting rows that were already created.\n\n---\n\nid: C034\nsource_type: complaint\ndate: 2026-03-26\nproduct_area: search\ntitle: Search ignores comments and attached PDFs\ntext: Most of our decisions happen in comment threads, and our contracts are attached as PDFs. Search finds neither, so I end up scrolling through pages by hand.\n\n---\n\nid: C030\nsource_type: complaint\ndate: 2026-03-16\nproduct_area: editor/pages\ntitle: Page history only goes back 30 days\ntext: A teammate deleted a section of our handbook two months ago and I can't restore it because history only goes back 30 days on our plan.\n\n---\n\nid: C004\nsource_type: complaint\ndate: 2025-12-18\nproduct_area: editor/pages\ntitle: Terraform snippets render as plain text\ntext: We document our infrastructure in Tessera and none of our Terraform (HCL) code gets highlighted. When we export the page to PDF for audits it is even harder to read.\n\n---\n\nid: C028\nsource_type: complaint\ndate: 2026-03-11\nproduct_area: calendar\ntitle: Editing one recurring event changes all of them\ntext: I moved this week's team standup to 10am and every future standup moved too. There is no 'only this event' option.\n\n---\n\nid: C027\nsource_type: complaint\ndate: 2026-03-09\nproduct_area: AI\ntitle: No way to verify an AI summary\ntext: I asked for a summary of last month's meeting notes. It looks right, but I would like links back to the actual pages so I can confirm the details before I share it.\n\n---\n\nid: C032\nsource_type: complaint\ndate: 2026-03-20\nproduct_area: AI\ntitle: Admins can't see how much AI the team is using\ntext: We are close to our AI allowance some months and I have no idea which teams are using it or for what. I need some visibility before renewal.\n\n---\n\nQuestion: How do teams handle documents they produce on a regular schedule?"
+  },
+  "output": {
+    "answer": "Teams can now automate the creation of regularly scheduled documents using Tessera's repeating database templates feature. This allows database templates to create new rows (such as weekly sync notes, monthly reports, or daily standup pages) on a set schedule. Users can specify the frequency (daily, weekly, monthly, yearly), the exact time, and the timezone for the new document to be created. Each new row is automatically filled with the template's content and property values, and date properties can be set to match the creation date, ensuring documents like weekly meeting pages are correctly dated. This feature is available on Plus, Business, and Enterprise plans, and schedules can be paused or edited without affecting previously created documents [R07-01].\n\nPreviously, teams had to manually remember to create these documents each week, as noted in a customer complaint about the lack of scheduled creation for weekly meeting notes [C029]. The new repeating templates feature directly addresses this need.",
+    "cited": [
+      {
+        "id": "C029",
+        "status": "current"
+      },
+      {
+        "id": "R07-01"
+      }
+    ]
+  },
+  "cited_not_retrieved": []
+}
